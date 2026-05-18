@@ -1,0 +1,13 @@
+{
+  "name": "roamerati",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Roamerati static site — open http://localhost:8080 after npm run dev",
+  "scripts": {
+    "dev": "serve roamerati -p 8080",
+    "start": "serve roamerati -p 8080"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
