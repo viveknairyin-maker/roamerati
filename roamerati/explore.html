@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore 50,000+ hidden gems on Roamerati. Filter by category, region, or route proximity." />
+  <meta name="theme-color" content="#2D6A4F" />
+  <meta property="og:title" content="Explore Hidden Gems — Roamerati" />
+  <meta property="og:description" content="Discover waterfalls, viewpoints, heritage sites, and secret cafés along any route." />
+  <meta property="og:type" content="website" />
+  <title>Explore Hidden Gems — Roamerati</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/pages/explore.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Navbar -->
+  <header class="navbar scrolled" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="navbar__logo" aria-label="Roamerati Home">
+        Roamerati<span class="navbar__logo-dot"></span>
+      </a>
+      <nav class="navbar__nav" aria-label="Desktop navigation">
+        <a href="explore.html" class="active">Explore</a>
+        <a href="index.html#how-it-works">How it Works</a>
+        <a href="guides.html">Guides</a>
+        <a href="index.html#community">Community</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="navbar__actions">
+        <a href="#" class="btn btn--ghost btn--sm">Sign In</a>
+        <a href="route-discovery.html" class="btn btn--primary btn--sm">Start a Route &rarr;</a>
+      </div>
+      <button class="navbar__menu-btn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="explore.html">Explore</a>
+    <a href="index.html#how-it-works">How it Works</a>
+    <a href="guides.html">Guides</a>
+    <a href="index.html#community">Community</a>
+    <a href="about.html">About</a>
+    <div class="mobile-menu__actions">
+      <a href="#" class="btn btn--ghost" style="width:200px;justify-content:center;">Sign In</a>
+      <a href="route-discovery.html" class="btn btn--primary" style="width:200px;justify-content:center;">Start a Route &rarr;</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="explore-hero" aria-label="Explore hero">
+      <div class="container">
+        <h1 class="reveal">Explore 50,000+ Hidden Gems.</h1>
+        <p class="reveal">Filter by category, region, or distance from any route.</p>
+        <div class="filter-bar reveal">
+          <input type="text" class="input-field" id="explore-search" placeholder="Search gems..." aria-label="Search gems" style="max-width:280px;" />
+          <select id="filter-category" aria-label="Filter by category">
+            <option value="">All Categories</option>
+            <option value="waterfall">Waterfalls</option>
+            <option value="viewpoint">Viewpoints</option>
+            <option value="heritage">Heritage</option>
+            <option value="cafe">Cafés</option>
+            <option value="nature">Nature</option>
+          </select>
+          <select id="filter-region" aria-label="Filter by region">
+            <option value="">All Regions</option>
+            <option value="karnataka">Karnataka</option>
+            <option value="kerala">Kerala</option>
+            <option value="maharashtra">Maharashtra</option>
+            <option value="tamil-nadu">Tamil Nadu</option>
+          </select>
+          <select id="filter-sort" aria-label="Sort by">
+            <option value="popular">Most Popular</option>
+            <option value="rating">Highest Rated</option>
+            <option value="nearest">Nearest to Route</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="section" style="padding-top:0;">
+      <div class="container explore-layout">
+        <!-- Sidebar Filters -->
+        <aside class="filter-sidebar reveal">
+          <h3>Filters</h3>
+
+          <div class="filter-group">
+            <p class="filter-group__title">Category</p>
+            <label class="filter-option">
+              <input type="checkbox" class="filter-category" value="waterfall" />
+              <span>Waterfalls</span>
+              <span class="filter-option__count">842</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" class="filter-category" value="viewpoint" />
+              <span>Viewpoints</span>
+              <span class="filter-option__count">1,204</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" class="filter-category" value="heritage" />
+              <span>Heritage</span>
+              <span class="filter-option__count">673</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" class="filter-category" value="cafe" />
+              <span>Local Cafés</span>
+              <span class="filter-option__count">438</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" class="filter-category" value="nature" />
+              <span>Nature</span>
+              <span class="filter-option__count">956</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" class="filter-category" value="adventure" />
+              <span>Adventure</span>
+              <span class="filter-option__count">325</span>
+            </label>
+          </div>
+
+          <div class="filter-group">
+            <p class="filter-group__title">Region</p>
+            <select id="filter-region-sidebar" aria-label="Filter by region" style="width:100%;">
+              <option value="">All Regions</option>
+              <option value="karnataka">Karnataka</option>
+              <option value="kerala">Kerala</option>
+              <option value="maharashtra">Maharashtra</option>
+              <option value="goa">Goa</option>
+              <option value="tamil-nadu">Tamil Nadu</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <p class="filter-group__title">Rating</p>
+            <label class="star-filter">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <span style="margin-left:4px;font-size:13px;color:#666;">& up</span>
+            </label>
+            <label class="star-filter">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <span style="margin-left:4px;font-size:13px;color:#666;">& up</span>
+            </label>
+          </div>
+
+          <div class="filter-group">
+            <label class="toggle-row" style="cursor:pointer;">
+              <span style="font-size:14px;color:#2C2C2C;font-weight:500;">Off-the-beaten-path only</span>
+              <label class="toggle-switch">
+                <input type="checkbox" id="filter-offbeat" />
+                <span class="toggle-slider"></span>
+              </label>
+            </label>
+          </div>
+        </aside>
+
+        <!-- Results Grid -->
+        <div>
+          <div class="results-header reveal">
+            <p class="results-count" id="results-count">9+ gems found</p>
+          </div>
+
+          <div class="results-grid reveal-stagger">
+            <!-- 9 Gem cards -->
+            <article class="gem-card" data-name="devara betta waterfall" data-category="waterfall" data-region="karnataka" data-offbeat="true">
+              <div class="gem-card__thumb" role="img" aria-label="Waterfall illustration">
+                <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <rect width="400" height="200" fill="#F0F9F1"/>
+                  <rect x="280" y="20" width="120" height="180" fill="#D4E8D5"/>
+                  <line x1="290" y1="40" x2="290" y2="180" stroke="#52B788" stroke-width="3" stroke-linecap="round"/>
+                  <line x1="310" y1="40" x2="310" y2="175" stroke="#52B788" stroke-width="2.5" stroke-linecap="round"/>
+                  <line x1="320" y1="40" x2="320" y2="165" stroke="#95D6B0" stroke-width="2" stroke-linecap="round"/>
+                  <ellipse cx="305" cy="185" rx="30" ry="8" fill="#E0F2E9" opacity="0.6"/>
+                  <ellipse cx="305" cy="192" rx="50" ry="6" fill="#52B788" opacity="0.3"/>
+                  <rect x="40" y="140" width="4" height="40" fill="#C5E8D0"/><circle cx="42" cy="135" r="18" fill="#D8F3DC"/>
+                </svg>
+              </div>
+              <div class="gem-card__content">
+                <div class="gem-card__meta"><span class="tag tag--green">Waterfall</span></div>
+                <h3 class="gem-card__title">Devara Betta Waterfall</h3>
+                <p class="gem-card__location">Near Sakleshpur, Karnataka</p>
+                <p class="gem-card__desc">Hidden cascade over mossy rocks into crystal pools.</p>
+                <div class="gem-card__footer">
+                  <div class="gem-card__stats"><span>&#9733; 4.8</span><span>&middot;</span><span>243 saves</span></div>
+                  <a href="#" class="gem-card__link">View &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="gem-card" data-name="sunset arch viewpoint" data-category="viewpoint" data-region="karnataka" data-offbeat="true">
+              <div class="gem-card__thumb" role="img" aria-label="Viewpoint illustration">
+                <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <rect width="400" height="200" fill="#F5F9F6"/>
+                  <path d="M 0 180 Q 80 155, 160 175 Q 240 190, 320 165 Q 360 155, 400 170 L 400 200 L 0 200 Z" fill="#D8F3DC"/>
+                  <path d="M 180 120 L 200 80 L 220 85 L 230 120 Z" fill="#C5DDC7"/>
+                  <circle cx="340" cy="50" r="20" fill="#D8F3DC" opacity="0.5"/>
+                </svg>
+              </div>
+              <div class="gem-card__content">
+                <div class="gem-card__meta"><span class="tag tag--green">Viewpoint</span></div>
+                <h3 class="gem-card__title">Sunset Arch Viewpoint</h3>
+                <p class="gem-card__location">Coorg Highlands, Karnataka</p>
+                <p class="gem-card__desc">Natural stone arch frames the Western Ghats at sunset.</p>
+                <div class="gem-card__footer">
+                  <div class="gem-card__stats"><span>&#9733; 4.9</span><span>&middot;</span><span>512 saves</span></div>
+                  <a href="#" class="gem-card__link">View &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="gem-card" data-name="nandi ancient well" data-category="heritage" data-region="karnataka" data-offbeat="true">
+              <div class="gem-card__thumb" role="img" aria-label="Heritage well illustration">
+                <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <rect width="400" height="200" fill="#F7F9F5"/>
+                  <rect x="140" y="130" width="120" height="50" fill="#E0E6D8"/>
+                  <rect x="185" y="95" width="10" height="60" fill="#C5D0B8"/>
+                  <rect x="205" y="90" width="10" height="60" fill="#C5D0B8"/>
+                  <path d="M 175 90 Q 200 55, 225 90" fill="#D4DDC8"/>
+                  <rect x="0" y="175" width="400" height="25" fill="#E8EDE3"/>
+                  <rect x="80" y="140" width="4" height="40" fill="#C5E8D0"/><circle cx="82" cy="135" r="16" fill="#D8F3DC"/>
+                </svg>
+              </div>
+              <div class="gem-card__content">
+                <div class="gem-card__meta"><span class="tag tag--green">Heritage</span></div>
+                <h3 class="gem-card__title">Nandi Ancient Well</h3>
+                <p class="gem-card__location">Off Nandi Hills Road, Karnataka</p>
+                <p class="gem-card__desc">12th-century stepwell hidden behind tamarind trees.</p>
+                <div class="gem-card__footer">
+                  <div class="gem-card__stats"><span>&#9733; 4.7</span><span>&middot;</span><span>189 saves</span></div>
+                  <a href="#" class="gem-card__link">View &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="gem-card" data-name="mist valley cafe" data-category="cafe" data-region="karnataka" data-offbeat="true">
+              <div class="gem-card__thumb" role="img" aria-label="Forest café illustration">
+                <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <rect width="400" height="200" fill="#F2F8F3"/>
+                  <rect x="150" y="110" width="100" height="60" rx="4" fill="#D4CFC4"/>
+                  <path d="M 145 110 L 200 75 L 255 110" fill="#C4BBAE"/>
+                  <rect x="185" y="130" width="30" height="40" rx="2" fill="#B0A898"/>
+                  <path d="M 195 70 Q 200 55, 190 45 Q 195 35, 205 30" stroke="#C5DDC7" stroke-width="2" fill="none" opacity="0.5"/>
+                  <rect x="60" y="80" width="6" height="100" fill="#C5E8D0"/><ellipse cx="63" cy="70" rx="50" ry="35" fill="#D8F3DC" opacity="0.7"/>
+                </svg>
+              </div>
+              <div class="gem-card__content">
+                <div class="gem-card__meta"><span class="tag tag--green">Café</span></div>
+                <h3 class="gem-card__title">Mist Valley Café</h3>
+                <p class="gem-card__location">Chikmagalur Route, Karnataka</p>
+                <p class="gem-card__desc">Tiny estate café serving single-origin under silver oak.</p>
+                <div class="gem-card__footer">
+                  <div class="gem-card__stats"><span>&#9733; 4.9</span><span>&middot;</span><span>876 saves</span></div>
+                  <a href="#" class="gem-card__link">View &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="gem-card" data-name="hanging bridge" data-category="nature" data-region="karnataka" data-offbeat="true">
+              <div class="gem-card__thumb" role="img" aria-label="Riverside bridge illustration">
+                <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <rect width="400" height="200" fill="#F0F7F2"/>
+                  <path d="M 0 155 Q 60 148, 120 155 Q 180 162, 240 155 Q 300 148, 360 155 Q 380 158, 400 155 L 400 200 L 0 200 Z" fill="#B8DEC8" opacity="0.4"/>
+                  <path d="M 120 90 L 120 130 M 200 85 L 200 130" stroke="#C5B898" stroke-width="2"/>
+                  <path d="M 120 90 Q 160 80, 200 85" stroke="#C5B898" stroke-width="2" fill="none"/>
+                  <rect x="280" y="110" width="5" height="50" fill="#C5E8D0"/><ellipse cx="282" cy="100" rx="35" ry="28" fill="#D8F3DC"/>
+                </svg>
+              </div>
+              <div class="gem-card__content">
+                <div class="gem-card__meta"><span class="tag tag--green">Nature</span></div>
+                <h3 class="gem-card__title">Hanging Bridge</h3>
+                <p class="gem-card__location">Agumbe Rainforest Road, Karnataka</p>
+                <p class="gem-card__desc">Century-old suspension bridge over turquoise streams.</p>
+                <div class="gem-card__footer">
+                  <div class="gem-card__stats"><span>&#9733; 4.6</span><span>&middot;</span><span>134 saves</span></div>
+                  <a href="#" class="gem-card__link">View &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="gem-card" data-name="sunset bastion" data-category="heritage" data-region="karnataka" data-offbeat="false">
+              <div class="gem-card__thumb" role="img" aria-label="Hilltop fort illustration">
+                <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <rect width="400" height="200" fill="#F5F7F3"/>
+                  <path d="M 0 200 L 120 80 Q 200 50, 280 90 L 400 200 Z" fill="#D4DCC8"/>
+                  <rect x="130" y="95" width="140" height="20" fill="#C4BAA8"/>
+                  <rect x="135" y="88" width="15" height="12" fill="#B8AA94"/>
+                  <rect x="160" y="88" width="15" height="12" fill="#B8AA94"/>
+                  <rect x="185" y="88" width="15" height="12" fill="#B8AA94"/>
+                  <path d="M 175 90 Q 200 55, 225 90" fill="#D4DDC8"/>
+                </svg>
+              </div>
+              <div class="gem-card__content">
+                <div class="gem-card__meta"><span class="tag tag--green">Heritage</span></div>
+                <h3 class="gem-card__title">Sunset Bastion</h3>
+                <p class="gem-card__location">Bidar Fort Outskirts, Karnataka</p>
+                <p class="gem-card__desc">Abandoned watchtower with panoramic Deccan views.</p>
+                <div class="gem-card__footer">
+                  <div class="gem-card__stats"><span>&#9733; 4.8</span><span>&middot;</span><span>267 saves</span></div>
+                  <a href="#" class="gem-card__link">View &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="gem-card" data-name="hebbe falls" data-category="waterfall" data-region="karnataka" data-offbeat="true">
+              <div class="gem-card__thumb" role="img" aria-label="Tall waterfall illustration">
+                <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <rect width="400" height="200" fill="#F0F9F1"/>
+                  <rect x="260" y="10" width="130" height="190" fill="#D4E8D5"/>
+                  <line x1="275" y1="30" x2="275" y2="170" stroke="#52B788" stroke-width="3" stroke-linecap="round"/>
+                  <line x1="290" y1="30" x2="290" y2="175" stroke="#7BC8A0" stroke-width="2.5" stroke-linecap="round"/>
+                  <line x1="305" y1="30" x2="305" y2="165" stroke="#52B788" stroke-width="3" stroke-linecap="round"/>
+                  <line x1="320" y1="30" x2="320" y2="170" stroke="#95D6B0" stroke-width="2" stroke-linecap="round"/>
+                  <ellipse cx="300" cy="182" rx="40" ry="10" fill="#E0F2E9" opacity="0.7"/>
+                  <ellipse cx="300" cy="192" rx="55" ry="7" fill="#52B788" opacity="0.3"/>
+                </svg>
+              </div>
+              <div class="gem-card__content">
+                <div class="gem-card__meta"><span class="tag tag--green">Waterfall</span></div>
+                <h3 class="gem-card__title">Hebbe Falls</h3>
+                <p class="gem-card__location">Near Kemmangundi, Karnataka</p>
+                <p class="gem-card__desc">Twin-stage falls deep in the Bhadra reserve forest.</p>
+                <div class="gem-card__footer">
+                  <div class="gem-card__stats"><span>&#9733; 4.9</span><span>&middot;</span><span>623 saves</span></div>
+                  <a href="#" class="gem-card__link">View &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="gem-card" data-name="rajas seat" data-category="viewpoint" data-region="karnataka" data-offbeat="false">
+              <div class="gem-card__thumb" role="img" aria-label="Garden viewpoint illustration">
+                <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <rect width="400" height="200" fill="#F5F9F6"/>
+                  <path d="M 0 160 Q 60 130, 120 155 Q 180 175, 240 145 Q 300 120, 360 150 Q 380 160, 400 150 L 400 200 L 0 200 Z" fill="#D8F3DC"/>
+                  <rect x="170" y="100" width="8" height="40" fill="#C5DDC7"/>
+                  <path d="M 160 100 L 174 70 L 188 100" fill="#A8C9AB"/>
+                  <circle cx="360" cy="45" r="16" fill="#D8F3DC" opacity="0.5"/>
+                  <rect x="50" y="125" width="4" height="45" fill="#C5E8D0"/><circle cx="52" cy="120" r="18" fill="#D8F3DC"/>
+                </svg>
+              </div>
+              <div class="gem-card__content">
+                <div class="gem-card__meta"><span class="tag tag--green">Viewpoint</span></div>
+                <h3 class="gem-card__title">Raja's Seat</h3>
+                <p class="gem-card__location">Madikeri, Coorg</p>
+                <p class="gem-card__desc">Historic garden where kings watched sunsets over valleys.</p>
+                <div class="gem-card__footer">
+                  <div class="gem-card__stats"><span>&#9733; 4.7</span><span>&middot;</span><span>445 saves</span></div>
+                  <a href="#" class="gem-card__link">View &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="gem-card" data-name="dubare elephant camp" data-category="nature" data-region="karnataka" data-offbeat="false">
+              <div class="gem-card__thumb" role="img" aria-label="River camp illustration">
+                <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <rect width="400" height="200" fill="#F0F7F2"/>
+                  <path d="M 0 150 Q 50 140, 100 150 Q 150 160, 200 145 Q 250 135, 300 148 Q 350 155, 400 145 L 400 200 L 0 200 Z" fill="#C8E6D5" opacity="0.5"/>
+                  <ellipse cx="120" cy="135" rx="30" ry="12" fill="#B8DEC8" opacity="0.4"/>
+                  <ellipse cx="280" cy="142" rx="35" ry="10" fill="#B8DEC8" opacity="0.4"/>
+                  <rect x="80" y="110" width="6" height="50" fill="#C5E8D0"/><ellipse cx="83" cy="100" rx="40" ry="30" fill="#D8F3DC"/>
+                  <rect x="300" y="100" width="5" height="55" fill="#C5E8D0"/><ellipse cx="302" cy="92" rx="38" ry="28" fill="#D8F3DC" opacity="0.7"/>
+                </svg>
+              </div>
+              <div class="gem-card__content">
+                <div class="gem-card__meta"><span class="tag tag--green">Nature</span></div>
+                <h3 class="gem-card__title">Dubare Elephant Camp</h3>
+                <p class="gem-card__location">Coorg Border, Karnataka</p>
+                <p class="gem-card__desc">Interact with elephants on the Kaveri riverbanks.</p>
+                <div class="gem-card__footer">
+                  <div class="gem-card__stats"><span>&#9733; 4.8</span><span>&middot;</span><span>912 saves</span></div>
+                  <a href="#" class="gem-card__link">View &rarr;</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="load-more reveal">
+            <button class="btn btn--secondary" id="load-more">Load More Gems</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__newsletter">
+        <h3>Get hidden gem alerts.</h3>
+        <p>Weekly discoveries delivered to your inbox. No spam, just wonder.</p>
+        <form class="footer__newsletter-form" onsubmit="event.preventDefault();alert('Thanks for subscribing!');">
+          <input type="email" placeholder="your@email.com" aria-label="Email address" required />
+          <button type="submit" class="btn btn--primary btn--sm">Subscribe</button>
+        </form>
+      </div>
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="navbar__logo">Roamerati<span class="navbar__logo-dot"></span></a>
+          <p>Every Route. A New Story.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 22 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.1 22C7.79 22.05 6.8 20.68 5.96 19.47C4.25 16.95 2.94 12.52 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.09 16.67C20.06 16.74 19.67 18.11 18.71 19.5ZM13 3.5C13.73 2.67 14.94 2.04 15.94 2C16.07 3.17 15.6 4.35 14.9 5.19C14.21 6.04 13.07 6.7 11.95 6.61C11.8 5.46 12.36 4.26 13 3.5Z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Product</h4>
+          <a href="explore.html">Explore</a>
+          <a href="route-discovery.html">Route Discovery</a>
+          <a href="guides.html">Local Guides</a>
+          <a href="index.html#community">Community</a>
+          <a href="#">Mobile App</a>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="about.html">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+          <a href="#">Partners</a>
+        </div>
+        <div class="footer__col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 Roamerati. Built for the curious traveler.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/pages/explore.js" defer></script>
+</body>
+</html>

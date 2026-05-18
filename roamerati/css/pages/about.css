@@ -1,0 +1,158 @@
+/* ===== About Page Styles ===== */
+
+.about-hero {
+  padding-top: calc(68px + 80px);
+  padding-bottom: 80px;
+  text-align: center;
+}
+
+.about-hero h1 {
+  max-width: 800px;
+  margin: 0 auto 16px;
+}
+
+.about-hero > p {
+  color: var(--c-mid);
+  font-size: 18px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* Mission */
+.mission-section {
+  background: var(--c-off-white);
+  padding: 80px 0;
+}
+
+.mission-quote {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 700;
+  font-style: italic;
+  color: var(--c-black);
+  line-height: 1.4;
+  max-width: 720px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+
+.mission-text {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--c-mid);
+}
+
+/* Values */
+.values-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .values-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.value-card {
+  background: var(--c-white);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--c-pale);
+  padding: 40px 32px;
+  text-align: center;
+  transition: transform var(--t-base) var(--ease-out), box-shadow var(--t-base) var(--ease-out);
+}
+
+.value-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.value-card__icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  color: var(--c-accent);
+}
+
+.value-card__icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.value-card h3 {
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.value-card p {
+  font-size: 15px;
+  color: var(--c-mid);
+  line-height: 1.7;
+}
+
+/* Team */
+.team-section {
+  background: var(--c-off-white);
+}
+
+.team-intro {
+  text-align: center;
+  max-width: 520px;
+  margin: 0 auto 48px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .team-grid {
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 800px;
+  }
+}
+
+.team-member {
+  text-align: center;
+}
+
+.team-member__avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--c-accent-pale);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  overflow: hidden;
+}
+
+.team-member__avatar svg {
+  width: 60px;
+  height: 60px;
+}
+
+.team-member__name {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--c-black);
+  margin-bottom: 2px;
+}
+
+.team-member__role {
+  font-size: 13px;
+  color: var(--c-mid);
+}

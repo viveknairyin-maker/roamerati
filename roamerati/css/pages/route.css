@@ -1,0 +1,358 @@
+/* ===== Route Discovery Page Styles ===== */
+
+.route-hero {
+  padding-top: calc(68px + 64px);
+  padding-bottom: 48px;
+  text-align: center;
+}
+
+@media (min-width: 1024px) {
+  .route-hero {
+    padding-top: calc(68px + 80px);
+  }
+}
+
+.route-hero h1 {
+  margin-bottom: 12px;
+}
+
+.route-hero > p {
+  color: var(--c-mid);
+  margin-bottom: 32px;
+}
+
+.route-hero__search {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.route-hero__search .search-bar {
+  padding: 20px;
+}
+
+@media (min-width: 768px) {
+  .route-hero__search .search-bar {
+    padding: 16px;
+  }
+}
+
+/* Results Section */
+.route-results {
+  display: none;
+  padding-bottom: 80px;
+}
+
+.route-results.active {
+  display: block;
+}
+
+.route-results__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 1024px) {
+  .route-results__grid {
+    grid-template-columns: 380px 1fr;
+  }
+}
+
+/* Route Summary Panel */
+.route-summary {
+  background: var(--c-white);
+  border: 1px solid var(--c-pale);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  height: fit-content;
+  box-shadow: var(--shadow-sm);
+}
+
+.route-summary__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--c-pale);
+}
+
+.route-summary__header svg {
+  width: 24px;
+  height: 24px;
+  color: var(--c-accent);
+}
+
+.route-summary__header h3 {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.route-summary__stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.route-summary__stat {
+  text-align: center;
+  padding: 16px;
+  background: var(--c-off-white);
+  border-radius: var(--radius-sm);
+}
+
+.route-summary__stat-value {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--c-black);
+  display: block;
+}
+
+.route-summary__stat-label {
+  font-size: 12px;
+  color: var(--c-mid);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.route-summary__gems-found {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px;
+  background: var(--c-accent-pale);
+  border-radius: var(--radius-sm);
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--c-accent);
+}
+
+.route-summary__gems-found svg {
+  width: 20px;
+  height: 20px;
+  color: var(--c-accent);
+}
+
+/* Gem list (itinerary) */
+.gem-list {
+  list-style: none;
+}
+
+.gem-list__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--c-pale);
+  cursor: grab;
+  transition: background var(--t-fast) ease;
+  border-radius: var(--radius-sm);
+  padding-left: 8px;
+  padding-right: 8px;
+  margin-left: -8px;
+  margin-right: -8px;
+}
+
+.gem-list__item:hover {
+  background: var(--c-off-white);
+}
+
+.gem-list__item:last-child {
+  border-bottom: none;
+}
+
+.gem-list__handle {
+  width: 16px;
+  height: 16px;
+  color: var(--c-light);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.gem-list__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--c-accent-pale);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.gem-list__icon svg {
+  width: 18px;
+  height: 18px;
+  color: var(--c-accent);
+}
+
+.gem-list__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.gem-list__name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--c-black);
+  margin-bottom: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gem-list__meta {
+  font-size: 12px;
+  color: var(--c-mid);
+}
+
+/* Route Map Visualization */
+.route-map-viz {
+  background: var(--c-white);
+  border: 1px solid var(--c-pale);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  position: relative;
+  min-height: 500px;
+}
+
+.route-map-viz svg {
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+}
+
+/* Gem pins on map */
+.map-pin {
+  cursor: pointer;
+  transition: transform var(--t-base) var(--ease-out);
+}
+
+.map-pin:hover {
+  transform: scale(1.15);
+}
+
+/* Bottom sheet for gem details */
+.gem-sheet {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--c-white);
+  border-top: 1px solid var(--c-pale);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  padding: 24px;
+  box-shadow: 0 -8px 32px color-mix(in srgb, var(--c-black) 10%, transparent);
+  transform: translateY(100%);
+  transition: transform 0.3s ease-out;
+  z-index: 10;
+}
+
+.gem-sheet.active {
+  transform: translateY(0);
+}
+
+.gem-sheet__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.gem-sheet__close {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--c-off-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: var(--c-mid);
+  transition: background var(--t-base) var(--ease-out);
+}
+
+.gem-sheet__close:hover {
+  background: var(--c-pale);
+}
+
+/* Gem detail cards row */
+.gem-detail-row {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 24px 0 8px;
+  scrollbar-width: none;
+}
+
+.gem-detail-row::-webkit-scrollbar {
+  display: none;
+}
+
+.gem-detail-card {
+  min-width: 260px;
+  background: var(--c-white);
+  border: 1px solid var(--c-pale);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.gem-detail-card__category {
+  margin-bottom: 8px;
+}
+
+.gem-detail-card__title {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.gem-detail-card__detour {
+  font-size: 13px;
+  color: var(--c-mid);
+  margin-bottom: 12px;
+}
+
+.gem-detail-card__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.gem-detail-card .star-rating {
+  margin-bottom: 12px;
+}
+
+/* Predefined route chips */
+.route-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.route-chip {
+  padding: 8px 16px;
+  background: var(--c-white);
+  border: 1.5px solid var(--c-pale);
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--c-charcoal);
+  cursor: pointer;
+  transition: all var(--t-base) var(--ease-out);
+}
+
+.route-chip:hover,
+.route-chip.active {
+  background: var(--c-accent);
+  color: var(--c-white);
+  border-color: var(--c-accent);
+}

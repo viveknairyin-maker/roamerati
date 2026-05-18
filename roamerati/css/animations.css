@@ -1,0 +1,284 @@
+/* ===== Roamerati Animations ===== */
+
+/* ----- Scroll Reveal ----- */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.08s; }
+.reveal-delay-2 { transition-delay: 0.16s; }
+.reveal-delay-3 { transition-delay: 0.24s; }
+.reveal-delay-4 { transition-delay: 0.32s; }
+.reveal-delay-5 { transition-delay: 0.40s; }
+.reveal-delay-6 { transition-delay: 0.48s; }
+
+/* Stagger children */
+.reveal-stagger > * {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.reveal-stagger.visible > *:nth-child(1) { transition-delay: 0s; }
+.reveal-stagger.visible > *:nth-child(2) { transition-delay: 0.08s; }
+.reveal-stagger.visible > *:nth-child(3) { transition-delay: 0.16s; }
+.reveal-stagger.visible > *:nth-child(4) { transition-delay: 0.24s; }
+.reveal-stagger.visible > *:nth-child(5) { transition-delay: 0.32s; }
+.reveal-stagger.visible > *:nth-child(6) { transition-delay: 0.40s; }
+.reveal-stagger.visible > *:nth-child(7) { transition-delay: 0.48s; }
+.reveal-stagger.visible > *:nth-child(8) { transition-delay: 0.56s; }
+
+.reveal-stagger.visible > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ----- Hero Stagger Animation ----- */
+.hero-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: heroFadeUp 0.7s ease-out forwards;
+}
+
+.hero-reveal-delay-1 { animation-delay: 0.1s; }
+.hero-reveal-delay-2 { animation-delay: 0.2s; }
+.hero-reveal-delay-3 { animation-delay: 0.3s; }
+.hero-reveal-delay-4 { animation-delay: 0.4s; }
+.hero-reveal-delay-5 { animation-delay: 0.5s; }
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ----- SVG Route Line Draw ----- */
+.route-line {
+  stroke-dasharray: var(--path-length);
+  stroke-dashoffset: var(--path-length);
+}
+
+.route-line.animate {
+  animation: drawLine 1.5s ease-out forwards;
+}
+
+@keyframes drawLine {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* ----- Gem Pin Pop-in ----- */
+.gem-pin {
+  opacity: 0;
+  transform: scale(0);
+  transform-origin: center bottom;
+}
+
+.gem-pin.animate {
+  animation: pinPopIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.gem-pin.delay-1 { animation-delay: 1.6s; }
+.gem-pin.delay-2 { animation-delay: 1.8s; }
+.gem-pin.delay-3 { animation-delay: 2.0s; }
+.gem-pin.delay-4 { animation-delay: 2.2s; }
+.gem-pin.delay-5 { animation-delay: 2.4s; }
+.gem-pin.delay-6 { animation-delay: 2.6s; }
+
+@keyframes pinPopIn {
+  from {
+    opacity: 0;
+    transform: scale(0);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ----- Floating Card Animation ----- */
+.float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.float-delay-1 { animation-delay: 0s; }
+.float-delay-2 { animation-delay: 0.5s; }
+.float-delay-3 { animation-delay: 1.0s; }
+.float-delay-4 { animation-delay: 1.5s; }
+.float-delay-5 { animation-delay: 2.0s; }
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* ----- Number Count Up ----- */
+.count-up {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ----- Fade Scale (for cards) ----- */
+.fade-scale {
+  opacity: 0;
+  transform: scale(0.95);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.fade-scale.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ----- Slide In Left ----- */
+.slide-in-left {
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.slide-in-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ----- Slide In Right ----- */
+.slide-in-right {
+  opacity: 0;
+  transform: translateX(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.slide-in-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ----- Pulse (for live indicators) ----- */
+.pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* ----- Topographic Background Pattern ----- */
+.topo-pattern {
+  position: relative;
+  overflow: hidden;
+}
+
+.topo-pattern::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cpath d='M10 50 Q 30 20, 50 50 T 90 50' stroke='%2352B788' stroke-width='0.5' fill='none' opacity='0.15'/%3E%3Cpath d='M0 70 Q 25 40, 50 70 T 100 70' stroke='%2352B788' stroke-width='0.5' fill='none' opacity='0.1'/%3E%3Cpath d='M20 30 Q 40 10, 60 30 T 100 30' stroke='%2352B788' stroke-width='0.5' fill='none' opacity='0.08'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+  pointer-events: none;
+}
+
+/* ----- Underline Slide (nav links) ----- */
+.underline-slide {
+  position: relative;
+}
+
+.underline-slide::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--c-accent);
+  border-radius: 1px;
+  transition: width 0.3s ease;
+}
+
+.underline-slide:hover::after {
+  width: 100%;
+}
+
+/* ----- Map Pin Tooltip ----- */
+.pin-tooltip {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  background: var(--c-white);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-lg);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--t-base) var(--ease-out), transform var(--t-base) var(--ease-out);
+  z-index: 10;
+}
+
+.pin-wrap:hover .pin-tooltip {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* ----- Route Demo Gem Cards (appear animation) ----- */
+.demo-gem-card {
+  opacity: 0;
+  transform: translateY(16px) scale(0.95);
+  transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+}
+
+.demo-gem-card.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* ----- Reduced Motion ----- */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .hero-reveal,
+  .fade-scale,
+  .slide-in-left,
+  .slide-in-right {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+
+  .float,
+  .pulse {
+    animation: none;
+  }
+
+  .route-line {
+    stroke-dashoffset: 0;
+  }
+
+  .gem-pin {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

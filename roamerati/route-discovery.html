@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover what's hiding on your route with Roamerati. Enter any origin and destination to find hidden gems along the way." />
+  <meta name="theme-color" content="#2D6A4F" />
+  <meta property="og:title" content="Route Discovery — Roamerati" />
+  <meta property="og:description" content="Enter your route and uncover hidden waterfalls, cafés, and heritage gems along the way." />
+  <meta property="og:type" content="website" />
+  <title>Route Discovery — Roamerati</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/pages/route.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="navbar scrolled" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="navbar__logo" aria-label="Roamerati Home">
+        Roamerati<span class="navbar__logo-dot"></span>
+      </a>
+      <nav class="navbar__nav" aria-label="Desktop navigation">
+        <a href="explore.html">Explore</a>
+        <a href="index.html#how-it-works">How it Works</a>
+        <a href="guides.html">Guides</a>
+        <a href="index.html#community">Community</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="navbar__actions">
+        <a href="#" class="btn btn--ghost btn--sm">Sign In</a>
+        <a href="route-discovery.html" class="btn btn--primary btn--sm">Start a Route &rarr;</a>
+      </div>
+      <button class="navbar__menu-btn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="explore.html">Explore</a>
+    <a href="index.html#how-it-works">How it Works</a>
+    <a href="guides.html">Guides</a>
+    <a href="index.html#community">Community</a>
+    <a href="about.html">About</a>
+    <div class="mobile-menu__actions">
+      <a href="#" class="btn btn--ghost" style="width:200px;justify-content:center;">Sign In</a>
+      <a href="route-discovery.html" class="btn btn--primary" style="width:200px;justify-content:center;">Start a Route &rarr;</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="route-hero" aria-label="Route discovery hero">
+      <div class="container">
+        <h1 class="reveal">What's hiding on your route?</h1>
+        <p class="reveal">Enter any two places and discover the extraordinary between them.</p>
+
+        <div class="route-hero__search reveal">
+          <div class="search-bar" style="padding:20px;">
+            <div style="display:flex;align-items:center;gap:8px;flex:1;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>
+              <input type="text" class="input-field" id="route-from" placeholder="From: City or Place" value="Mysuru" aria-label="From" />
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;flex:1;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <input type="text" class="input-field" id="route-to" placeholder="To: Destination" value="Coorg" aria-label="To" />
+            </div>
+            <button class="btn btn--primary btn--lg" id="route-discover-btn">Discover &rarr;</button>
+          </div>
+        </div>
+
+        <div class="route-chips reveal">
+          <button class="route-chip active" data-route="mysuru-coorg">Mysuru &rarr; Coorg</button>
+          <button class="route-chip" data-route="bangalore-hampi">Bangalore &rarr; Hampi</button>
+          <button class="route-chip" data-route="mumbai-lonavala">Mumbai &rarr; Lonavala</button>
+          <button class="route-chip" data-route="pune-mahabaleshwar">Pune &rarr; Mahabaleshwar</button>
+          <button class="route-chip" data-route="mangalore-coorg">Mangalore &rarr; Coorg</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="route-results active" id="route-results" aria-label="Route results">
+      <div class="container">
+        <div class="route-results__grid">
+          <!-- Left Panel: Route Summary -->
+          <aside class="route-summary" id="route-summary" aria-label="Route summary">
+            <div class="route-summary__header">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <h3>Mysuru &rarr; Coorg</h3>
+            </div>
+            <div class="route-summary__stats">
+              <div class="route-summary__stat">
+                <span class="route-summary__stat-value">120 km</span>
+                <span class="route-summary__stat-label">Distance</span>
+              </div>
+              <div class="route-summary__stat">
+                <span class="route-summary__stat-value">3 hrs</span>
+                <span class="route-summary__stat-label">Drive Time</span>
+              </div>
+            </div>
+            <div class="route-summary__gems-found">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>
+              5 hidden gems along this route
+            </div>
+            <div style="font-size:14px;color:#666;margin-bottom:16px;">
+              <strong>With all gems:</strong> ~4 extra hours
+            </div>
+            <p style="font-size:13px;color:#999;margin-bottom:12px;">Itinerary (drag to reorder):</p>
+            <ul class="gem-list">
+              <li class="gem-list__item">
+                <svg class="gem-list__handle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="6" r="1.5" fill="currentColor"/><circle cx="9" cy="12" r="1.5" fill="currentColor"/><circle cx="9" cy="18" r="1.5" fill="currentColor"/><circle cx="15" cy="6" r="1.5" fill="currentColor"/><circle cx="15" cy="12" r="1.5" fill="currentColor"/><circle cx="15" cy="18" r="1.5" fill="currentColor"/></svg>
+                <div class="gem-list__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+                <div class="gem-list__info">
+                  <p class="gem-list__name">Dubare Elephant Camp</p>
+                  <p class="gem-list__meta">Wildlife &middot; 2 km detour</p>
+                </div>
+              </li>
+              <li class="gem-list__item">
+                <svg class="gem-list__handle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="6" r="1.5" fill="currentColor"/><circle cx="9" cy="12" r="1.5" fill="currentColor"/><circle cx="9" cy="18" r="1.5" fill="currentColor"/><circle cx="15" cy="6" r="1.5" fill="currentColor"/><circle cx="15" cy="12" r="1.5" fill="currentColor"/><circle cx="15" cy="18" r="1.5" fill="currentColor"/></svg>
+                <div class="gem-list__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+                <div class="gem-list__info">
+                  <p class="gem-list__name">Nisargadhama Forest</p>
+                  <p class="gem-list__meta">Nature &middot; 0.5 km off NH</p>
+                </div>
+              </li>
+              <li class="gem-list__item">
+                <svg class="gem-list__handle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="6" r="1.5" fill="currentColor"/><circle cx="9" cy="12" r="1.5" fill="currentColor"/><circle cx="9" cy="18" r="1.5" fill="currentColor"/><circle cx="15" cy="6" r="1.5" fill="currentColor"/><circle cx="15" cy="12" r="1.5" fill="currentColor"/><circle cx="15" cy="18" r="1.5" fill="currentColor"/></svg>
+                <div class="gem-list__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div>
+                <div class="gem-list__info">
+                  <p class="gem-list__name">Madikeri Fort View</p>
+                  <p class="gem-list__meta">Heritage &middot; On route</p>
+                </div>
+              </li>
+              <li class="gem-list__item">
+                <svg class="gem-list__handle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="6" r="1.5" fill="currentColor"/><circle cx="9" cy="12" r="1.5" fill="currentColor"/><circle cx="9" cy="18" r="1.5" fill="currentColor"/><circle cx="15" cy="6" r="1.5" fill="currentColor"/><circle cx="15" cy="12" r="1.5" fill="currentColor"/><circle cx="15" cy="18" r="1.5" fill="currentColor"/></svg>
+                <div class="gem-list__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg></div>
+                <div class="gem-list__info">
+                  <p class="gem-list__name">Raja's Seat Sunrise</p>
+                  <p class="gem-list__meta">Viewpoint &middot; 1 km detour</p>
+                </div>
+              </li>
+              <li class="gem-list__item">
+                <svg class="gem-list__handle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="6" r="1.5" fill="currentColor"/><circle cx="9" cy="12" r="1.5" fill="currentColor"/><circle cx="9" cy="18" r="1.5" fill="currentColor"/><circle cx="15" cy="6" r="1.5" fill="currentColor"/><circle cx="15" cy="12" r="1.5" fill="currentColor"/><circle cx="15" cy="18" r="1.5" fill="currentColor"/></svg>
+                <div class="gem-list__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
+                <div class="gem-list__info">
+                  <p class="gem-list__name">Abbey Falls Trail</p>
+                  <p class="gem-list__meta">Waterfall &middot; 3 km detour</p>
+                </div>
+              </li>
+            </ul>
+          </aside>
+
+          <!-- Right Panel: Route Map -->
+          <div>
+            <div class="route-map-viz" id="route-map-viz" aria-label="Route map visualization">
+              <svg viewBox="0 0 550 480" style="width:100%;height:100%;" role="img" aria-label="Route map">
+                <rect width="550" height="480" fill="#FAFBFA"/>
+                <!-- Grid lines -->
+                <line x1="0" y1="120" x2="550" y2="120" stroke="#F0F0F0" stroke-width="1"/>
+                <line x1="0" y1="240" x2="550" y2="240" stroke="#F0F0F0" stroke-width="1"/>
+                <line x1="0" y1="360" x2="550" y2="360" stroke="#F0F0F0" stroke-width="1"/>
+                <line x1="137" y1="0" x2="137" y2="480" stroke="#F0F0F0" stroke-width="1"/>
+                <line x1="275" y1="0" x2="275" y2="480" stroke="#F0F0F0" stroke-width="1"/>
+                <line x1="412" y1="0" x2="412" y2="480" stroke="#F0F0F0" stroke-width="1"/>
+                <!-- Terrain -->
+                <path d="M 0 420 Q 60 380, 120 400 Q 200 430, 300 380 Q 400 340, 550 360 L 550 480 L 0 480 Z" fill="#F2F7F3"/>
+                <path d="M 0 450 Q 80 430, 160 445 Q 280 465, 400 430 Q 480 410, 550 425 L 550 480 L 0 480 Z" fill="#E8F0EA"/>
+                <!-- Background route -->
+                <path d="M 50 420 C 100 380, 120 300, 160 260 C 200 220, 220 200, 260 180 C 300 160, 340 140, 380 120 C 420 100, 460 80, 500 60" fill="none" stroke="#E0F0E3" stroke-width="10" stroke-linecap="round"/>
+                <!-- Animated route -->
+                <path class="route-line" d="M 50 420 C 100 380, 120 300, 160 260 C 200 220, 220 200, 260 180 C 300 160, 340 140, 380 120 C 420 100, 460 80, 500 60" fill="none" stroke="#2D6A4F" stroke-width="5" stroke-linecap="round"/>
+                <!-- Origin -->
+                <circle cx="50" cy="420" r="10" fill="#2D6A4F" stroke="#fff" stroke-width="3"/>
+                <text x="50" y="448" text-anchor="middle" font-family="DM Sans" font-size="12" font-weight="600" fill="#2C2C2C">Mysuru</text>
+                <!-- Destination -->
+                <circle cx="500" cy="60" r="10" fill="#2D6A4F" stroke="#fff" stroke-width="3"/>
+                <text x="500" y="88" text-anchor="middle" font-family="DM Sans" font-size="12" font-weight="600" fill="#2C2C2C">Coorg</text>
+                <!-- Gem pins -->
+                <g class="gem-pin" style="opacity:0;transform:scale(0);transform-origin:130px 368px;">
+                  <circle cx="130" cy="368" r="18" fill="#2D6A4F" stroke="#fff" stroke-width="3"/>
+                  <text x="130" y="373" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">1</text>
+                </g>
+                <g class="gem-pin" style="opacity:0;transform:scale(0);transform-origin:194px 302px;">
+                  <circle cx="194" cy="302" r="18" fill="#2D6A4F" stroke="#fff" stroke-width="3"/>
+                  <text x="194" y="307" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">2</text>
+                </g>
+                <g class="gem-pin" style="opacity:0;transform:scale(0);transform-origin:286px 226px;">
+                  <circle cx="286" cy="226" r="18" fill="#2D6A4F" stroke="#fff" stroke-width="3"/>
+                  <text x="286" y="231" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">3</text>
+                </g>
+                <g class="gem-pin" style="opacity:0;transform:scale(0);transform-origin:370px 154px;">
+                  <circle cx="370" cy="154" r="18" fill="#2D6A4F" stroke="#fff" stroke-width="3"/>
+                  <text x="370" y="159" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">4</text>
+                </g>
+                <g class="gem-pin" style="opacity:0;transform:scale(0);transform-origin:450px 96px;">
+                  <circle cx="450" cy="96" r="18" fill="#2D6A4F" stroke="#fff" stroke-width="3"/>
+                  <text x="450" y="101" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">5</text>
+                </g>
+                <!-- Compass -->
+                <circle cx="500" cy="420" r="20" fill="#fff" stroke="#E8E8E8" stroke-width="1.5"/>
+                <text x="500" y="404" text-anchor="middle" font-size="10" font-weight="700" fill="#2D6A4F">N</text>
+                <line x1="500" y1="405" x2="500" y2="435" stroke="#2D6A4F" stroke-width="1.5"/>
+                <line x1="485" y1="420" x2="515" y2="420" stroke="#E8E8E8" stroke-width="1"/>
+              </svg>
+
+              <!-- Bottom sheet for gem detail -->
+              <div class="gem-sheet" id="gem-sheet" aria-hidden="true">
+                <div class="gem-sheet__header">
+                  <div id="gem-sheet-content">
+                    <h4 style="font-size:16px;font-weight:700;">Select a gem pin on the map to view details.</h4>
+                  </div>
+                  <button class="gem-sheet__close" id="gem-sheet-close" aria-label="Close details">&times;</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Gem detail cards row -->
+            <div class="gem-detail-row" id="gem-detail-row" style="margin-top:24px;">
+              <div class="gem-detail-card">
+                <div class="gem-detail-card__category"><span class="tag tag--green">Wildlife</span></div>
+                <h4 class="gem-detail-card__title">Dubare Elephant Camp</h4>
+                <p class="gem-detail-card__detour">2 km detour</p>
+                <div class="star-rating"><svg viewBox="0 0 24 24" width="14" height="14" fill="#D4A017"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg> 4.8</div>
+                <div class="gem-detail-card__actions">
+                  <button class="btn btn--secondary btn--sm" onclick="showGemDetail('Dubare Elephant Camp')">Details</button>
+                  <button class="btn btn--primary btn--sm">Add to Route</button>
+                </div>
+              </div>
+              <div class="gem-detail-card">
+                <div class="gem-detail-card__category"><span class="tag tag--green">Nature</span></div>
+                <h4 class="gem-detail-card__title">Nisargadhama Forest</h4>
+                <p class="gem-detail-card__detour">0.5 km off NH</p>
+                <div class="star-rating"><svg viewBox="0 0 24 24" width="14" height="14" fill="#D4A017"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg> 4.7</div>
+                <div class="gem-detail-card__actions">
+                  <button class="btn btn--secondary btn--sm" onclick="showGemDetail('Nisargadhama Forest')">Details</button>
+                  <button class="btn btn--primary btn--sm">Add to Route</button>
+                </div>
+              </div>
+              <div class="gem-detail-card">
+                <div class="gem-detail-card__category"><span class="tag tag--green">Heritage</span></div>
+                <h4 class="gem-detail-card__title">Madikeri Fort View</h4>
+                <p class="gem-detail-card__detour">On route</p>
+                <div class="star-rating"><svg viewBox="0 0 24 24" width="14" height="14" fill="#D4A017"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg> 4.6</div>
+                <div class="gem-detail-card__actions">
+                  <button class="btn btn--secondary btn--sm" onclick="showGemDetail('Madikeri Fort View')">Details</button>
+                  <button class="btn btn--primary btn--sm">Add to Route</button>
+                </div>
+              </div>
+              <div class="gem-detail-card">
+                <div class="gem-detail-card__category"><span class="tag tag--green">Viewpoint</span></div>
+                <h4 class="gem-detail-card__title">Raja's Seat Sunrise</h4>
+                <p class="gem-detail-card__detour">1 km detour</p>
+                <div class="star-rating"><svg viewBox="0 0 24 24" width="14" height="14" fill="#D4A017"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg> 4.9</div>
+                <div class="gem-detail-card__actions">
+                  <button class="btn btn--secondary btn--sm" onclick="showGemDetail('Raja\'s Seat')">Details</button>
+                  <button class="btn btn--primary btn--sm">Add to Route</button>
+                </div>
+              </div>
+              <div class="gem-detail-card">
+                <div class="gem-detail-card__category"><span class="tag tag--green">Waterfall</span></div>
+                <h4 class="gem-detail-card__title">Abbey Falls Trail</h4>
+                <p class="gem-detail-card__detour">3 km detour</p>
+                <div class="star-rating"><svg viewBox="0 0 24 24" width="14" height="14" fill="#D4A017"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg> 4.8</div>
+                <div class="gem-detail-card__actions">
+                  <button class="btn btn--secondary btn--sm" onclick="showGemDetail('Abbey Falls')">Details</button>
+                  <button class="btn btn--primary btn--sm">Add to Route</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__newsletter">
+        <h3>Get hidden gem alerts.</h3>
+        <p>Weekly discoveries delivered to your inbox. No spam, just wonder.</p>
+        <form class="footer__newsletter-form" onsubmit="event.preventDefault();alert('Thanks for subscribing!');">
+          <input type="email" placeholder="your@email.com" aria-label="Email address" required />
+          <button type="submit" class="btn btn--primary btn--sm">Subscribe</button>
+        </form>
+      </div>
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="navbar__logo">Roamerati<span class="navbar__logo-dot"></span></a>
+          <p>Every Route. A New Story.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 22 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.1 22C7.79 22.05 6.8 20.68 5.96 19.47C4.25 16.95 2.94 12.52 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.09 16.67C20.06 16.74 19.67 18.11 18.71 19.5ZM13 3.5C13.73 2.67 14.94 2.04 15.94 2C16.07 3.17 15.6 4.35 14.9 5.19C14.21 6.04 13.07 6.7 11.95 6.61C11.8 5.46 12.36 4.26 13 3.5Z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Product</h4>
+          <a href="explore.html">Explore</a>
+          <a href="route-discovery.html">Route Discovery</a>
+          <a href="guides.html">Local Guides</a>
+          <a href="index.html#community">Community</a>
+          <a href="#">Mobile App</a>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="about.html">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+          <a href="#">Partners</a>
+        </div>
+        <div class="footer__col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 Roamerati. Built for the curious traveler.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/route-map.js" defer></script>
+  <script src="js/pages/route.js" defer></script>
+</body>
+</html>

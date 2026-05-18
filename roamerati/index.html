@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Roamerati — Discover hidden gems, scenic stops, and local experiences along every route. Every Route. A New Story." />
+  <meta name="theme-color" content="#2D6A4F" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Roamerati — Every Route. A New Story." />
+  <meta property="og:description" content="Route-based travel discovery. Find hidden waterfalls, cafés, and heritage gems along any journey." />
+  <meta property="og:type" content="website" />
+
+  <title>Roamerati — Every Route. A New Story.</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/pages/home.css" />
+</head>
+<body>
+  <!-- Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="navbar__logo" aria-label="Roamerati Home">
+        Roamerati<span class="navbar__logo-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="navbar__nav" aria-label="Desktop navigation">
+        <a href="explore.html">Explore</a>
+        <a href="#how-it-works">How it Works</a>
+        <a href="guides.html">Guides</a>
+        <a href="#community">Community</a>
+        <a href="about.html">About</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#" class="btn btn--ghost btn--sm">Sign In</a>
+        <a href="route-discovery.html" class="btn btn--primary btn--sm">Start a Route &rarr;</a>
+      </div>
+
+      <button class="navbar__menu-btn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="explore.html">Explore</a>
+    <a href="#how-it-works">How it Works</a>
+    <a href="guides.html">Guides</a>
+    <a href="#community">Community</a>
+    <a href="about.html">About</a>
+    <div class="mobile-menu__actions">
+      <a href="#" class="btn btn--ghost" style="width:200px;justify-content:center;">Sign In</a>
+      <a href="route-discovery.html" class="btn btn--primary" style="width:200px;justify-content:center;">Start a Route &rarr;</a>
+    </div>
+  </div>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main-content">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-label="Hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="hero__eyebrow hero-reveal hero-reveal-delay-1">ROUTE-BASED TRAVEL DISCOVERY</span>
+          <h1 class="hero__headline hero-reveal hero-reveal-delay-2">
+            <span class="hero__headline-line1">Every Route.</span>
+            <span class="hero__headline-line2">A New Story.</span>
+          </h1>
+          <p class="hero__subheadline hero-reveal hero-reveal-delay-3">
+            Discover hidden waterfalls, local cafés, heritage gems, and unforgettable stops along every journey. Not just the destination &mdash; the entire road.
+          </p>
+
+          <div class="hero__search hero-reveal hero-reveal-delay-4">
+            <div class="search-bar">
+              <div style="display:flex;align-items:center;gap:8px;flex:1;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>
+                <input type="text" class="input-field" id="hero-from" placeholder="From: City or Place" aria-label="Starting location" />
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;flex:1;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                <input type="text" class="input-field" id="hero-to" placeholder="To: Destination" aria-label="Destination" />
+              </div>
+              <a href="route-discovery.html" class="btn btn--primary btn--lg">
+                Discover the Journey &rarr;
+              </a>
+            </div>
+          </div>
+
+          <p class="hero__search-examples hero-reveal hero-reveal-delay-5">
+            Try:
+            <a href="route-discovery.html">Mysuru &rarr; Coorg</a> &middot;
+            <a href="route-discovery.html">Bangalore &rarr; Hampi</a> &middot;
+            <a href="route-discovery.html">Pune &rarr; Mahabaleshwar</a>
+          </p>
+        </div>
+
+        <!-- Hero SVG Route Illustration -->
+        <div class="hero__illustration" aria-label="Animated route map illustration">
+          <svg viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stylized route map with waypoints">
+            <!-- Background hills -->
+            <path d="M 0 380 Q 60 340, 120 370 Q 180 400, 240 360 Q 300 320, 380 350 Q 440 370, 500 340 Q 540 320, 600 340 L 600 500 L 0 500 Z" fill="#F7F7F5" />
+            <path d="M 0 420 Q 80 390, 160 410 Q 240 430, 320 400 Q 400 370, 480 390 Q 540 405, 600 380 L 600 500 L 0 500 Z" fill="#EEF5F0" />
+
+            <!-- Abstract trees -->
+            <g fill="#D8F3DC">
+              <circle cx="80" cy="350" r="12" /><rect x="78" y="355" width="4" height="16" fill="#C5E8D0"/>
+              <circle cx="100" cy="340" r="10" /><rect x="98" y="345" width="4" height="14" fill="#C5E8D0"/>
+              <circle cx="460" cy="330" r="14" /><rect x="458" y="337" width="4" height="16" fill="#C5E8D0"/>
+              <circle cx="490" cy="325" r="11" /><rect x="488" y="330" width="4" height="14" fill="#C5E8D0"/>
+              <circle cx="200" cy="360" r="9" /><rect x="198" y="365" width="4" height="12" fill="#C5E8D0"/>
+            </g>
+
+            <!-- Mountain peaks background -->
+            <path d="M 120 280 L 150 230 L 180 280 Z" fill="#E8F5EC" />
+            <path d="M 400 260 L 440 200 L 480 260 Z" fill="#E8F5EC" />
+            <path d="M 480 290 L 510 250 L 540 290 Z" fill="#E8F5EC" />
+
+            <!-- Route shadow path -->
+            <path d="M 80 440 C 140 400, 180 340, 240 300 C 300 260, 340 240, 400 200 C 440 170, 480 140, 520 100" fill="none" stroke="#D8F3DC" stroke-width="8" stroke-linecap="round" />
+
+            <!-- Animated route line -->
+            <path class="route-line" d="M 80 440 C 140 400, 180 340, 240 300 C 300 260, 340 240, 400 200 C 440 170, 480 140, 520 100" fill="none" stroke="#2D6A4F" stroke-width="5" stroke-linecap="round" />
+
+            <!-- Origin dot -->
+            <circle cx="80" cy="440" r="9" fill="#2D6A4F" stroke="#fff" stroke-width="3" />
+            <text x="80" y="468" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12" font-weight="600" fill="#2C2C2C">Origin</text>
+
+            <!-- Destination dot -->
+            <circle cx="520" cy="100" r="9" fill="#2D6A4F" stroke="#fff" stroke-width="3" />
+            <text x="520" y="85" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12" font-weight="600" fill="#2C2C2C">Destination</text>
+
+            <!-- Waypoint pins (pop in after route draws) -->
+            <g class="gem-pin" style="opacity:0;transform:scale(0);transform-origin:180px 360px;">
+              <circle cx="180" cy="360" r="16" fill="#2D6A4F" stroke="#fff" stroke-width="3" />
+              <text x="180" y="365" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff">1</text>
+            </g>
+            <g class="gem-pin" style="opacity:0;transform:scale(0);transform-origin:280px 290px;">
+              <circle cx="280" cy="290" r="16" fill="#2D6A4F" stroke="#fff" stroke-width="3" />
+              <text x="280" y="295" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff">2</text>
+            </g>
+            <g class="gem-pin" style="opacity:0;transform:scale(0);transform-origin:360px 230px;">
+              <circle cx="360" cy="230" r="16" fill="#2D6A4F" stroke="#fff" stroke-width="3" />
+              <text x="360" y="235" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff">3</text>
+            </g>
+            <g class="gem-pin" style="opacity:0;transform:scale(0);transform-origin:430px 175px;">
+              <circle cx="430" cy="175" r="16" fill="#2D6A4F" stroke="#fff" stroke-width="3" />
+              <text x="430" y="180" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff">4</text>
+            </g>
+            <g class="gem-pin" style="opacity:0;transform:scale(0);transform-origin:485px 130px;">
+              <circle cx="485" cy="130" r="16" fill="#2D6A4F" stroke="#fff" stroke-width="3" />
+              <text x="485" y="135" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11" font-weight="700" fill="#fff">5</text>
+            </g>
+          </svg>
+
+          <!-- Floating label cards -->
+          <div class="float-card float float-delay-1" style="top:66%;left:22%;">Waterfall</div>
+          <div class="float-card float float-delay-2" style="top:52%;left:38%;">Café</div>
+          <div class="float-card float float-delay-3" style="top:38%;left:50%;">Viewpoint</div>
+          <div class="float-card float float-delay-4" style="top:28%;left:62%;">Heritage</div>
+          <div class="float-card float float-delay-5" style="top:18%;left:74%;">Scenic Stop</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOCIAL PROOF / STATS BAR ===== -->
+    <section class="stats-bar" aria-label="Statistics">
+      <div class="container">
+        <div class="stats-bar__grid reveal-stagger">
+          <div class="stats-bar__item">
+            <span class="stats-bar__number count-up" data-count="50000" data-suffix="+" data-duration="1500">0</span>
+            <p class="stats-bar__label">Hidden Gems</p>
+          </div>
+          <div class="stats-bar__item">
+            <span class="stats-bar__number count-up" data-count="12000" data-suffix="+" data-duration="1500">0</span>
+            <p class="stats-bar__label">Active Travelers</p>
+          </div>
+          <div class="stats-bar__item">
+            <span class="stats-bar__number count-up" data-count="800" data-suffix="+" data-duration="1500">0</span>
+            <p class="stats-bar__label">Local Guides</p>
+          </div>
+          <div class="stats-bar__item">
+            <span class="stats-bar__number" style="font-family:'Fraunces',serif;font-size:clamp(36px,4vw,48px);font-weight:700;color:#0A0A0A;">4.9<span style="color:#D4A017;">&#9733;</span></span>
+            <p class="stats-bar__label">Average Rating</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="section" id="how-it-works" aria-label="How it works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">HOW IT WORKS</span>
+          <h2>Three steps to an unforgettable journey.</h2>
+        </div>
+
+        <div class="how-it-works__cards reveal-stagger">
+          <!-- Card 1 -->
+          <div class="step-card">
+            <span class="step-card__number">01</span>
+            <div class="step-card__icon">
+              <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="28" cy="28" r="26" stroke="#2D6A4F" stroke-width="2" fill="#D8F3DC" opacity="0.3"/>
+                <path d="M16 36 L28 20 L40 36" stroke="#2D6A4F" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                <circle cx="28" cy="20" r="4" fill="#2D6A4F"/>
+                <circle cx="16" cy="36" r="3" fill="#2D6A4F"/>
+                <circle cx="40" cy="36" r="3" fill="#2D6A4F"/>
+              </svg>
+            </div>
+            <h3 class="step-card__title">Enter Your Route</h3>
+            <p class="step-card__desc">Type where you're starting and where you're headed. That's it. No trip planning required.</p>
+          </div>
+
+          <!-- Step connector -->
+          <svg class="step-connector step-connector--1" width="60" height="20" viewBox="0 0 60 20" style="display:none;" aria-hidden="true">
+            <path d="M0 10 Q 15 0, 30 10 T 60 10" stroke="#E8E8E8" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+          </svg>
+
+          <!-- Card 2 -->
+          <div class="step-card">
+            <span class="step-card__number">02</span>
+            <div class="step-card__icon">
+              <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="28" cy="28" r="26" stroke="#2D6A4F" stroke-width="2" fill="#D8F3DC" opacity="0.3"/>
+                <circle cx="24" cy="24" r="10" stroke="#2D6A4F" stroke-width="2.5" fill="none"/>
+                <line x1="31" y1="31" x2="40" y2="40" stroke="#2D6A4F" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M32 14 L34 18 L38 18 L35 21 L36 25 L32 23 L28 25 L29 21 L26 18 L30 18 Z" fill="#2D6A4F"/>
+              </svg>
+            </div>
+            <h3 class="step-card__title">Discover Hidden Gems</h3>
+            <p class="step-card__desc">Our AI scans your entire route and surfaces remarkable stops — waterfalls, secret cafés, ancient ruins — within your detour comfort.</p>
+          </div>
+
+          <!-- Step connector -->
+          <svg class="step-connector step-connector--2" width="60" height="20" viewBox="0 0 60 20" style="display:none;" aria-hidden="true">
+            <path d="M0 10 Q 15 0, 30 10 T 60 10" stroke="#E8E8E8" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+          </svg>
+
+          <!-- Card 3 -->
+          <div class="step-card">
+            <span class="step-card__number">03</span>
+            <div class="step-card__icon">
+              <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="28" cy="28" r="26" stroke="#2D6A4F" stroke-width="2" fill="#D8F3DC" opacity="0.3"/>
+                <path d="M12 18 L28 10 L44 18 L44 40 L28 48 L12 40 Z" stroke="#2D6A4F" stroke-width="2" stroke-linejoin="round" fill="none"/>
+                <circle cx="28" cy="29" r="6" stroke="#2D6A4F" stroke-width="2" fill="none"/>
+                <circle cx="28" cy="29" r="2" fill="#2D6A4F"/>
+              </svg>
+            </div>
+            <h3 class="step-card__title">Own the Journey</h3>
+            <p class="step-card__desc">Save your route, book a local guide, share your trip. Every journey becomes a story worth telling.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ROUTE DISCOVERY DEMO ===== -->
+    <section class="section route-demo" id="route-demo" aria-label="Route discovery demo">
+      <div class="container">
+        <div class="section-header reveal" style="text-align:center;margin:0 auto 48px;">
+          <span class="eyebrow">LIVE DEMO &mdash; NO SIGNUP NEEDED</span>
+          <h2>See what's hiding on your next drive.</h2>
+          <p>Enter any two cities and watch your route come alive.</p>
+        </div>
+
+        <div class="route-demo__input-area reveal">
+          <div class="search-bar">
+            <div style="display:flex;align-items:center;gap:8px;flex:1;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>
+              <input type="text" class="input-field" id="demo-from" placeholder="From: City or Place" value="Mysuru" aria-label="From" />
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;flex:1;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <input type="text" class="input-field" id="demo-to" placeholder="To: Destination" value="Coorg" aria-label="To" />
+            </div>
+            <button class="btn btn--primary" id="demo-btn">Show Me &rarr;</button>
+          </div>
+        </div>
+
+        <!-- Route chips -->
+        <div class="route-chips reveal">
+          <button class="route-chip active" data-route="mysuru-coorg">Mysuru &rarr; Coorg</button>
+          <button class="route-chip" data-route="bangalore-hampi">Bangalore &rarr; Hampi</button>
+          <button class="route-chip" data-route="mumbai-lonavala">Mumbai &rarr; Lonavala</button>
+          <button class="route-chip" data-route="pune-mahabaleshwar">Pune &rarr; Mahabaleshwar</button>
+          <button class="route-chip" data-route="mangalore-coorg">Mangalore &rarr; Coorg</button>
+        </div>
+
+        <!-- Route Visualization -->
+        <div class="route-demo__viz reveal" id="demo-viz" style="margin-top:32px;min-height:360px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#F7F7F5 0%,#EEF5F0 100%);">
+          <svg viewBox="0 0 550 480" style="width:100%;height:100%;max-height:400px;" role="img" aria-label="Route visualization">
+            <!-- Default placeholder route -->
+            <path d="M 50 420 C 100 380, 120 300, 160 260 C 200 220, 220 200, 260 180 C 300 160, 340 140, 380 120 C 420 100, 460 80, 500 60" fill="none" stroke="#D8F3DC" stroke-width="8" stroke-linecap="round"/>
+            <path class="route-line" d="M 50 420 C 100 380, 120 300, 160 260 C 200 220, 220 200, 260 180 C 300 160, 340 140, 380 120 C 420 100, 460 80, 500 60" fill="none" stroke="#2D6A4F" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="50" cy="420" r="8" fill="#2D6A4F"/>
+            <text x="50" y="445" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12" font-weight="600" fill="#2C2C2C">Mysuru</text>
+            <circle cx="500" cy="60" r="8" fill="#2D6A4F"/>
+            <text x="500" y="85" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12" font-weight="600" fill="#2C2C2C">Coorg</text>
+          </svg>
+        </div>
+
+        <!-- Gem cards row -->
+        <div class="route-demo__gems-row" id="demo-gems" style="margin-top:16px;"></div>
+
+        <p class="route-demo__disclaimer">These are illustrative examples. <a href="#" style="color:#2D6A4F;font-weight:500;">Sign up</a> to unlock your actual route.</p>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED HIDDEN GEMS ===== -->
+    <section class="section" id="gems" aria-label="Featured hidden gems">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">COMMUNITY DISCOVERIES</span>
+          <h2>Places people almost drove past.</h2>
+          <p>Real stops, real stories &mdash; submitted by the Roamerati community.</p>
+        </div>
+
+        <div class="gems-grid reveal-stagger">
+          <!-- Gem 1: Waterfall -->
+          <article class="gem-card">
+            <div class="gem-card__thumb" role="img" aria-label="Waterfall illustration">
+              <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                <rect width="400" height="200" fill="#F0F9F1"/>
+                <!-- Cliff -->
+                <rect x="280" y="20" width="120" height="180" fill="#D4E8D5"/>
+                <rect x="275" y="15" width="130" height="20" rx="4" fill="#C5DDC7"/>
+                <!-- Waterfall lines -->
+                <line x1="290" y1="40" x2="290" y2="180" stroke="#52B788" stroke-width="3" stroke-linecap="round"/>
+                <line x1="300" y1="40" x2="300" y2="170" stroke="#7BC8A0" stroke-width="2" stroke-linecap="round"/>
+                <line x1="310" y1="40" x2="310" y2="175" stroke="#52B788" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="320" y1="40" x2="320" y2="165" stroke="#95D6B0" stroke-width="2" stroke-linecap="round"/>
+                <!-- Mist at base -->
+                <ellipse cx="305" cy="185" rx="30" ry="8" fill="#E0F2E9" opacity="0.6"/>
+                <ellipse cx="290" cy="190" rx="20" ry="5" fill="#E0F2E9" opacity="0.4"/>
+                <!-- Pool -->
+                <ellipse cx="305" cy="192" rx="50" ry="6" fill="#52B788" opacity="0.3"/>
+                <!-- Rocks -->
+                <ellipse cx="260" cy="195" rx="15" ry="5" fill="#C5DDC7"/>
+                <ellipse cx="350" cy="195" rx="12" ry="4" fill="#C5DDC7"/>
+                <!-- Background trees -->
+                <rect x="40" y="140" width="4" height="40" fill="#C5E8D0"/><circle cx="42" cy="135" r="18" fill="#D8F3DC"/>
+                <rect x="80" y="150" width="3" height="30" fill="#C5E8D0"/><circle cx="81" cy="146" r="14" fill="#D8F3DC"/>
+                <rect x="120" y="130" width="4" height="50" fill="#C5E8D0"/><circle cx="122" cy="125" r="20" fill="#D8F3DC"/>
+                <!-- Sky elements -->
+                <circle cx="340" cy="50" r="15" fill="#D8F3DC" opacity="0.4"/>
+              </svg>
+            </div>
+            <div class="gem-card__content">
+              <div class="gem-card__meta">
+                <span class="tag tag--green">Waterfall</span>
+              </div>
+              <h3 class="gem-card__title">Devara Betta Waterfall</h3>
+              <p class="gem-card__location">12 km off NH-275, Karnataka</p>
+              <p class="gem-card__desc">A hidden cascade tumbling over moss-covered rocks into a crystal-clear pool. Perfect for a mid-drive dip.</p>
+              <div class="gem-card__footer">
+                <div class="gem-card__stats">
+                  <span>&#9733; 4.8</span>
+                  <span>&middot;</span>
+                  <span>243 saves</span>
+                </div>
+                <a href="#" class="gem-card__link">View Details &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Gem 2: Viewpoint -->
+          <article class="gem-card">
+            <div class="gem-card__thumb" role="img" aria-label="Viewpoint illustration">
+              <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                <rect width="400" height="200" fill="#F5F9F6"/>
+                <!-- Horizon -->
+                <line x1="0" y1="140" x2="400" y2="140" stroke="#D4E8D5" stroke-width="1"/>
+                <!-- Rolling hills -->
+                <path d="M 0 160 Q 60 130, 120 155 Q 180 175, 240 145 Q 300 120, 360 150 Q 380 160, 400 150 L 400 200 L 0 200 Z" fill="#E0F2E9"/>
+                <path d="M 0 180 Q 80 155, 160 175 Q 240 190, 320 165 Q 360 155, 400 170 L 400 200 L 0 200 Z" fill="#D8F3DC"/>
+                <!-- Viewpoint rock -->
+                <path d="M 180 120 L 200 80 L 220 85 L 230 120 Z" fill="#C5DDC7"/>
+                <rect x="195" y="85" width="10" height="8" rx="2" fill="#A8C9AB"/>
+                <!-- Sun -->
+                <circle cx="340" cy="50" r="20" fill="#D8F3DC" opacity="0.5"/>
+                <circle cx="340" cy="50" r="12" fill="#52B788" opacity="0.2"/>
+                <!-- Bird silhouettes -->
+                <path d="M 280 40 Q 285 35, 290 40 Q 295 35, 300 40" stroke="#2D6A4F" stroke-width="1.5" fill="none" opacity="0.3"/>
+                <path d="M 300 55 Q 304 50, 308 55 Q 312 50, 316 55" stroke="#2D6A4F" stroke-width="1.2" fill="none" opacity="0.2"/>
+                <!-- Foreground grass -->
+                <line x1="40" y1="190" x2="38" y2="175" stroke="#C5E8D0" stroke-width="2" stroke-linecap="round"/>
+                <line x1="48" y1="192" x2="46" y2="178" stroke="#C5E8D0" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="320" y1="188" x2="322" y2="174" stroke="#C5E8D0" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="gem-card__content">
+              <div class="gem-card__meta">
+                <span class="tag tag--green">Viewpoint</span>
+              </div>
+              <h3 class="gem-card__title">Sunset Arch Viewpoint</h3>
+              <p class="gem-card__location">Coorg Highlands, Karnataka</p>
+              <p class="gem-card__desc">A natural stone arch frames the Western Ghats at golden hour. Local coffee farmers know it as the best sunset spot.</p>
+              <div class="gem-card__footer">
+                <div class="gem-card__stats">
+                  <span>&#9733; 4.9</span>
+                  <span>&middot;</span>
+                  <span>512 saves</span>
+                </div>
+                <a href="#" class="gem-card__link">View Details &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Gem 3: Heritage -->
+          <article class="gem-card">
+            <div class="gem-card__thumb" role="img" aria-label="Heritage site illustration">
+              <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                <rect width="400" height="200" fill="#F7F9F5"/>
+                <!-- Temple base -->
+                <rect x="140" y="130" width="120" height="50" fill="#E0E6D8"/>
+                <!-- Temple pillars -->
+                <rect x="145" y="100" width="10" height="50" fill="#C5D0B8"/>
+                <rect x="165" y="95" width="10" height="55" fill="#C5D0B8"/>
+                <rect x="185" y="90" width="10" height="60" fill="#C5D0B8"/>
+                <rect x="205" y="90" width="10" height="60" fill="#C5D0B8"/>
+                <rect x="225" y="95" width="10" height="55" fill="#C5D0B8"/>
+                <rect x="245" y="100" width="10" height="50" fill="#C5D0B8"/>
+                <!-- Arch -->
+                <path d="M 185 90 Q 200 60, 215 90" fill="none" stroke="#B0C4A2" stroke-width="3"/>
+                <!-- Dome -->
+                <path d="M 175 90 Q 200 55, 225 90" fill="#D4DDC8"/>
+                <circle cx="200" cy="65" r="8" fill="#C5D0B8"/>
+                <!-- Small shikhara -->
+                <path d="M 198 55 L 200 25 L 202 55" fill="#B8C4A8"/>
+                <!-- Ground -->
+                <rect x="0" y="175" width="400" height="25" fill="#E8EDE3"/>
+                <!-- Trees around -->
+                <rect x="80" y="140" width="4" height="40" fill="#C5E8D0"/><circle cx="82" cy="135" r="16" fill="#D8F3DC"/>
+                <rect x="300" y="130" width="4" height="50" fill="#C5E8D0"/><circle cx="302" cy="125" r="20" fill="#D8F3DC"/>
+                <!-- Path stones -->
+                <ellipse cx="200" cy="188" rx="30" ry="5" fill="#D4DDC8"/>
+                <!-- Sky gradient hint -->
+                <rect x="0" y="0" width="400" height="70" fill="#EDF5EE" opacity="0.5"/>
+              </svg>
+            </div>
+            <div class="gem-card__content">
+              <div class="gem-card__meta">
+                <span class="tag tag--green">Heritage</span>
+              </div>
+              <h3 class="gem-card__title">Nandi Ancient Well</h3>
+              <p class="gem-card__location">Off Nandi Hills Road, Karnataka</p>
+              <p class="gem-card__desc">A 12th-century stepwell with intricate carvings, hidden behind a grove of tamarind trees. Barely marked on any map.</p>
+              <div class="gem-card__footer">
+                <div class="gem-card__stats">
+                  <span>&#9733; 4.7</span>
+                  <span>&middot;</span>
+                  <span>189 saves</span>
+                </div>
+                <a href="#" class="gem-card__link">View Details &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Gem 4: Forest Café -->
+          <article class="gem-card">
+            <div class="gem-card__thumb" role="img" aria-label="Forest café illustration">
+              <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                <rect width="400" height="200" fill="#F2F8F3"/>
+                <!-- Café cabin -->
+                <rect x="150" y="110" width="100" height="60" rx="4" fill="#D4CFC4"/>
+                <path d="M 145 110 L 200 75 L 255 110" fill="#C4BBAE"/>
+                <!-- Door -->
+                <rect x="185" y="130" width="30" height="40" rx="2" fill="#B0A898"/>
+                <circle cx="208" cy="150" r="3" fill="#8A8078"/>
+                <!-- Window -->
+                <rect x="160" y="125" width="18" height="18" rx="2" fill="#A8D5BA"/>
+                <rect x="220" y="125" width="18" height="18" rx="2" fill="#A8D5BA"/>
+                <!-- Smoke -->
+                <path d="M 195 70 Q 200 55, 190 45 Q 195 35, 205 30" stroke="#C5DDC7" stroke-width="2" fill="none" opacity="0.5" stroke-linecap="round"/>
+                <!-- Canopy trees -->
+                <rect x="60" y="80" width="6" height="100" fill="#C5E8D0"/><ellipse cx="63" cy="70" rx="50" ry="35" fill="#D8F3DC" opacity="0.7"/>
+                <rect x="310" y="90" width="5" height="90" fill="#C5E8D0"/><ellipse cx="312" cy="80" rx="45" ry="30" fill="#D8F3DC" opacity="0.7"/>
+                <rect x="110" y="120" width="4" height="60" fill="#C5E8D0"/><ellipse cx="112" cy="115" rx="25" ry="20" fill="#D8F3DC" opacity="0.5"/>
+                <!-- Ground -->
+                <rect x="0" y="165" width="400" height="35" fill="#E0ECE2"/>
+                <!-- Path -->
+                <path d="M 215 170 Q 230 180, 250 190 L 240 195 Q 220 185, 210 175 Z" fill="#C8D4CA"/>
+                <!-- Signboard -->
+                <rect x="260" y="140" width="30" height="18" rx="2" fill="#E8E3D8"/>
+                <line x1="275" y1="158" x2="275" y2="175" stroke="#C4BBAE" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="gem-card__content">
+              <div class="gem-card__meta">
+                <span class="tag tag--green">Café</span>
+              </div>
+              <h3 class="gem-card__title">Mist Valley Café</h3>
+              <p class="gem-card__location">Chikmagalur Route, Karnataka</p>
+              <p class="gem-card__desc">A tiny estate café serving single-origin coffee under a canopy of silver oak. No signboard, just the aroma.</p>
+              <div class="gem-card__footer">
+                <div class="gem-card__stats">
+                  <span>&#9733; 4.9</span>
+                  <span>&middot;</span>
+                  <span>876 saves</span>
+                </div>
+                <a href="#" class="gem-card__link">View Details &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Gem 5: Riverside -->
+          <article class="gem-card">
+            <div class="gem-card__thumb" role="img" aria-label="Riverside illustration">
+              <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                <rect width="400" height="200" fill="#F0F7F2"/>
+                <!-- River waves -->
+                <path d="M 0 140 Q 50 135, 100 140 Q 150 145, 200 140 Q 250 135, 300 140 Q 350 145, 400 140 L 400 200 L 0 200 Z" fill="#C8E6D5" opacity="0.5"/>
+                <path d="M 0 155 Q 60 148, 120 155 Q 180 162, 240 155 Q 300 148, 360 155 Q 380 158, 400 155 L 400 200 L 0 200 Z" fill="#B8DEC8" opacity="0.4"/>
+                <!-- Gentle bank -->
+                <path d="M 0 130 Q 80 125, 160 135 Q 200 140, 240 130 L 240 200 L 0 200 Z" fill="#D8E8D0"/>
+                <!-- Hanging bridge hint -->
+                <path d="M 120 90 L 120 130 M 200 85 L 200 130" stroke="#C5B898" stroke-width="2"/>
+                <path d="M 120 90 Q 160 80, 200 85" stroke="#C5B898" stroke-width="2" fill="none"/>
+                <line x1="135" y1="87" x2="135" y2="125" stroke="#D4CFC4" stroke-width="1" opacity="0.6"/>
+                <line x1="150" y1="84" x2="150" y2="128" stroke="#D4CFC4" stroke-width="1" opacity="0.6"/>
+                <line x1="165" y1="83" x2="165" y2="129" stroke="#D4CFC4" stroke-width="1" opacity="0.6"/>
+                <line x1="180" y1="84" x2="180" y2="128" stroke="#D4CFC4" stroke-width="1" opacity="0.6"/>
+                <!-- Forest on right bank -->
+                <rect x="280" y="110" width="5" height="50" fill="#C5E8D0"/><ellipse cx="282" cy="100" rx="35" ry="28" fill="#D8F3DC"/>
+                <rect x="330" y="120" width="4" height="40" fill="#C5E8D0"/><ellipse cx="332" cy="112" rx="25" ry="20" fill="#D8F3DC" opacity="0.7"/>
+                <!-- Stones in river -->
+                <ellipse cx="80" cy="150" rx="12" ry="5" fill="#C8D4CA"/>
+                <ellipse cx="180" cy="165" rx="8" ry="3" fill="#B8C4BA"/>
+                <!-- Sky -->
+                <rect x="0" y="0" width="400" height="80" fill="#E8F4EA" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="gem-card__content">
+              <div class="gem-card__meta">
+                <span class="tag tag--green">Nature</span>
+              </div>
+              <h3 class="gem-card__title">Hanging Bridge</h3>
+              <p class="gem-card__location">Agumbe Rainforest Road, Karnataka</p>
+              <p class="gem-card__desc">A century-old suspension bridge over a turquoise stream. The forest around it teems with rare amphibians.</p>
+              <div class="gem-card__footer">
+                <div class="gem-card__stats">
+                  <span>&#9733; 4.6</span>
+                  <span>&middot;</span>
+                  <span>134 saves</span>
+                </div>
+                <a href="#" class="gem-card__link">View Details &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Gem 6: Hilltop Fort -->
+          <article class="gem-card">
+            <div class="gem-card__thumb" role="img" aria-label="Hilltop fort illustration">
+              <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                <rect width="400" height="200" fill="#F5F7F3"/>
+                <!-- Hill -->
+                <path d="M 0 200 L 120 80 Q 200 50, 280 90 L 400 200 Z" fill="#D4DCC8"/>
+                <path d="M 0 200 L 100 130 Q 200 100, 300 140 L 400 200 Z" fill="#C8D4BA" opacity="0.6"/>
+                <!-- Fort walls -->
+                <rect x="130" y="95" width="140" height="20" fill="#C4BAA8"/>
+                <!-- Battlements -->
+                <rect x="135" y="88" width="15" height="12" fill="#B8AA94"/>
+                <rect x="160" y="88" width="15" height="12" fill="#B8AA94"/>
+                <rect x="185" y="88" width="15" height="12" fill="#B8AA94"/>
+                <rect x="210" y="88" width="15" height="12" fill="#B8AA94"/>
+                <rect x="235" y="88" width="15" height="12" fill="#B8AA94"/>
+                <!-- Gate arch -->
+                <path d="M 185 115 L 185 95 Q 200 80, 215 95 L 215 115" fill="#A89880"/>
+                <!-- Tower -->
+                <rect x="255" y="70" width="20" height="45" fill="#C4BAA8"/>
+                <path d="M 253 70 L 265 52 L 277 70" fill="#B8AA94"/>
+                <rect x="260" y="80" width="6" height="8" rx="3" fill="#A09078"/>
+                <!-- Flag -->
+                <line x1="265" y1="52" x2="265" y2="35" stroke="#8A8078" stroke-width="1.5"/>
+                <path d="M 265 35 L 280 40 L 265 45" fill="#D8F3DC"/>
+                <!-- Path up hill -->
+                <path d="M 200 200 Q 210 160, 200 115" stroke="#B8C4AA" stroke-width="8" fill="none" stroke-linecap="round"/>
+                <!-- Grass patches -->
+                <ellipse cx="80" cy="170" rx="20" ry="8" fill="#C8D4BA" opacity="0.5"/>
+                <ellipse cx="340" cy="165" rx="25" ry="10" fill="#C8D4BA" opacity="0.4"/>
+                <!-- Clouds -->
+                <ellipse cx="100" cy="50" rx="25" ry="10" fill="#E8EDE5" opacity="0.5"/>
+                <ellipse cx="320" cy="40" rx="20" ry="8" fill="#E8EDE5" opacity="0.4"/>
+              </svg>
+            </div>
+            <div class="gem-card__content">
+              <div class="gem-card__meta">
+                <span class="tag tag--green">Heritage</span>
+              </div>
+              <h3 class="gem-card__title">Sunset Bastion</h3>
+              <p class="gem-card__location">Bidar Fort Outskirts, Karnataka</p>
+              <p class="gem-card__desc">An abandoned watchtower on the fort's outer wall. Climb at dusk for panoramic views of the Deccan plateau.</p>
+              <div class="gem-card__footer">
+                <div class="gem-card__stats">
+                  <span>&#9733; 4.8</span>
+                  <span>&middot;</span>
+                  <span>267 saves</span>
+                </div>
+                <a href="#" class="gem-card__link">View Details &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CATEGORIES EXPLORER ===== -->
+    <section class="section" aria-label="Explore by category">
+      <div class="container" style="text-align:center;">
+        <div class="section-header reveal" style="margin:0 auto 40px;text-align:center;">
+          <h2>Explore by what moves you.</h2>
+        </div>
+
+        <div class="categories__row reveal-stagger">
+          <button class="category-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            Waterfalls
+          </button>
+          <button class="category-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            Viewpoints
+          </button>
+          <button class="category-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M2 22h20M2 6h20M2 10h20M2 14h20"/><path d="M6 2v20M18 2v20" opacity="0.3"/></svg>
+            Heritage
+          </button>
+          <button class="category-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            Local Cafés
+          </button>
+          <button class="category-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            Nature
+          </button>
+          <button class="category-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            Off-Road
+          </button>
+          <button class="category-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+            Cultural
+          </button>
+          <button class="category-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            Adventure
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LOCAL GUIDES ===== -->
+    <section class="section guides-section" id="community" aria-label="Local guides">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">EXPERT LOCAL GUIDES</span>
+          <h2>Travel with someone who knows every secret.</h2>
+          <p>Verified local experts across 200+ routes. Book by the hour or full day.</p>
+        </div>
+
+        <div class="guides-row reveal-stagger">
+          <!-- Guide 1 -->
+          <article class="guide-card" data-name="Ravi Shankar" data-region="Western Ghats">
+            <div class="guide-card__avatar">
+              <svg viewBox="0 0 80 80" aria-hidden="true">
+                <circle cx="40" cy="40" r="38" fill="#D8F3DC"/>
+                <circle cx="40" cy="32" r="14" fill="#2D6A4F" opacity="0.7"/>
+                <path d="M20 68 Q 20 50, 40 50 Q 60 50, 60 68" fill="#2D6A4F" opacity="0.5"/>
+                <circle cx="52" cy="24" r="6" fill="#52B788" opacity="0.4"/>
+              </svg>
+            </div>
+            <h3 class="guide-card__name">Ravi Shankar</h3>
+            <p class="guide-card__region">Western Ghats &middot; Coorg &middot; Kodavas</p>
+            <p style="font-size:13px;color:#666;margin-bottom:12px;">Kannada, English, Hindi</p>
+            <div class="guide-card__tags">
+              <span class="tag tag--green">Trekking</span>
+              <span class="tag tag--green">Photography Spots</span>
+              <span class="tag tag--green">Heritage Tours</span>
+            </div>
+            <div class="guide-card__rating">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="#D4A017"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <span style="font-weight:600;">4.9</span>
+              <span style="color:#999;">(28 trips)</span>
+            </div>
+            <p class="guide-card__price">from &#8377;1,200/day</p>
+            <div class="guide-card__actions">
+              <a href="#" class="btn btn--secondary btn--sm">View Profile</a>
+              <button class="btn btn--primary btn--sm">Book Now</button>
+            </div>
+          </article>
+
+          <!-- Guide 2 -->
+          <article class="guide-card" data-name="Meena Pillai" data-region="Kerala">
+            <div class="guide-card__avatar">
+              <svg viewBox="0 0 80 80" aria-hidden="true">
+                <circle cx="40" cy="40" r="38" fill="#D8F3DC"/>
+                <circle cx="36" cy="30" r="13" fill="#2D6A4F" opacity="0.6"/>
+                <path d="M18 66 Q 18 48, 36 48 Q 54 48, 54 66" fill="#2D6A4F" opacity="0.4"/>
+                <rect x="48" y="22" width="10" height="10" rx="3" fill="#52B788" opacity="0.4"/>
+              </svg>
+            </div>
+            <h3 class="guide-card__name">Meena Pillai</h3>
+            <p class="guide-card__region">Kerala Backroads &middot; Alleppey &middot; Munnar</p>
+            <p style="font-size:13px;color:#666;margin-bottom:12px;">Malayalam, English, Tamil</p>
+            <div class="guide-card__tags">
+              <span class="tag tag--green">Backwater Tours</span>
+              <span class="tag tag--green">Food Trails</span>
+              <span class="tag tag--green">Village Walks</span>
+            </div>
+            <div class="guide-card__rating">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="#D4A017"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <span style="font-weight:600;">4.8</span>
+              <span style="color:#999;">(42 trips)</span>
+            </div>
+            <p class="guide-card__price">from &#8377;1,500/day</p>
+            <div class="guide-card__actions">
+              <a href="#" class="btn btn--secondary btn--sm">View Profile</a>
+              <button class="btn btn--primary btn--sm">Book Now</button>
+            </div>
+          </article>
+
+          <!-- Guide 3 -->
+          <article class="guide-card" data-name="Aditya Hegde" data-region="Karnataka">
+            <div class="guide-card__avatar">
+              <svg viewBox="0 0 80 80" aria-hidden="true">
+                <circle cx="40" cy="40" r="38" fill="#D8F3DC"/>
+                <circle cx="40" cy="34" r="15" fill="#2D6A4F" opacity="0.75"/>
+                <path d="M22 70 Q 22 52, 40 52 Q 58 52, 58 70" fill="#2D6A4F" opacity="0.55"/>
+                <path d="M55 25 Q 62 22, 60 32 Q 58 38, 52 35" fill="none" stroke="#52B788" stroke-width="2" opacity="0.5"/>
+              </svg>
+            </div>
+            <h3 class="guide-card__name">Aditya Hegde</h3>
+            <p class="guide-card__region">Hampi &middot; Badami &middot; Deccan History</p>
+            <p style="font-size:13px;color:#666;margin-bottom:12px;">Kannada, English, Hindi</p>
+            <div class="guide-card__tags">
+              <span class="tag tag--green">History Expert</span>
+              <span class="tag tag--green">Architecture</span>
+              <span class="tag tag--green">Cycling Tours</span>
+            </div>
+            <div class="guide-card__rating">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="#D4A017"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <span style="font-weight:600;">5.0</span>
+              <span style="color:#999;">(35 trips)</span>
+            </div>
+            <p class="guide-card__price">from &#8377;1,800/day</p>
+            <div class="guide-card__actions">
+              <a href="#" class="btn btn--secondary btn--sm">View Profile</a>
+              <button class="btn btn--primary btn--sm">Book Now</button>
+            </div>
+          </article>
+
+          <!-- Guide 4 -->
+          <article class="guide-card" data-name="Kavitha Nair" data-region="Coorg">
+            <div class="guide-card__avatar">
+              <svg viewBox="0 0 80 80" aria-hidden="true">
+                <circle cx="40" cy="40" r="38" fill="#D8F3DC"/>
+                <circle cx="40" cy="31" r="14" fill="#2D6A4F" opacity="0.65"/>
+                <path d="M20 67 Q 20 49, 40 49 Q 60 49, 60 67" fill="#2D6A4F" opacity="0.45"/>
+                <circle cx="28" cy="24" r="5" fill="#52B788" opacity="0.35"/>
+              </svg>
+            </div>
+            <h3 class="guide-card__name">Kavitha Nair</h3>
+            <p class="guide-card__region">Coorg Trails &middot; Homestays &middot; Plantations</p>
+            <p style="font-size:13px;color:#666;margin-bottom:12px;">Kannada, English, Malayalam</p>
+            <div class="guide-card__tags">
+              <span class="tag tag--green">Coffee Tours</span>
+              <span class="tag tag--green">Trekking</span>
+              <span class="tag tag--green">Bird Watching</span>
+            </div>
+            <div class="guide-card__rating">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="#D4A017"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <span style="font-weight:600;">4.7</span>
+              <span style="color:#999;">(19 trips)</span>
+            </div>
+            <p class="guide-card__price">from &#8377;1,400/day</p>
+            <div class="guide-card__actions">
+              <a href="#" class="btn btn--secondary btn--sm">View Profile</a>
+              <button class="btn btn--primary btn--sm">Book Now</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COMMUNITY STORIES ===== -->
+    <section class="section" id="stories" aria-label="Community stories">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">TRIP STORIES</span>
+          <h2>Real journeys. Real discoveries.</h2>
+        </div>
+
+        <div class="stories-grid reveal-stagger">
+          <!-- Story 1 -->
+          <article class="story-card">
+            <div class="story-card__header" role="img" aria-label="Mountain road illustration">
+              <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                <rect width="400" height="220" fill="#E8F0EA"/>
+                <!-- Mountain range -->
+                <path d="M 0 220 L 80 100 L 140 160 L 200 60 L 280 140 L 340 80 L 400 130 L 400 220 Z" fill="#D4E4D6"/>
+                <path d="M 0 220 L 60 140 L 120 180 L 180 100 L 260 160 L 320 120 L 400 170 L 400 220 Z" fill="#C5D9C8"/>
+                <!-- Winding road -->
+                <path d="M -10 200 Q 50 185, 100 190 Q 160 195, 200 175 Q 250 150, 300 160 Q 360 170, 410 140" stroke="#A8BFA8" stroke-width="8" fill="none" stroke-linecap="round"/>
+                <!-- Sun -->
+                <circle cx="340" cy="50" r="18" fill="#D8E8D4" opacity="0.5"/>
+                <!-- Car -->
+                <rect x="185" y="168" width="16" height="8" rx="3" fill="#2D6A4F" opacity="0.6"/>
+                <circle cx="188" cy="176" r="2.5" fill="#2D6A4F" opacity="0.6"/>
+                <circle cx="197" cy="176" r="2.5" fill="#2D6A4F" opacity="0.6"/>
+              </svg>
+            </div>
+            <div class="story-card__content">
+              <div class="story-card__route">
+                <span class="route-badge">Bangalore &rarr; Sakleshpur</span>
+              </div>
+              <h3 class="story-card__title">We Pulled Over for a 'Random Stop'. It Was the Best Decision of the Drive.</h3>
+              <div class="story-card__author">
+                <div class="story-card__author-avatar">
+                  <svg viewBox="0 0 32 32"><circle cx="16" cy="14" r="8" fill="#2D6A4F" opacity="0.5"/><path d="M8 30 Q 8 20, 16 20 Q 24 20, 24 30" fill="#2D6A4F" opacity="0.3"/></svg>
+                </div>
+                <div class="story-card__author-info">
+                  <div class="story-card__author-name">Arjun Menon</div>
+                  <div class="story-card__author-badge">Verified Traveler</div>
+                </div>
+              </div>
+              <div class="story-card__meta">
+                <span>6 min read</span>
+                <span>&middot;</span>
+                <span>3 days ago</span>
+              </div>
+              <div class="story-card__tags">
+                <span class="tag tag--grey">#roadtrip</span>
+                <span class="tag tag--grey">#hidden-gems</span>
+                <span class="tag tag--grey">#sakleshpur</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Story 2 -->
+          <article class="story-card">
+            <div class="story-card__header" role="img" aria-label="Coastal road illustration">
+              <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                <rect width="400" height="220" fill="#E8EEF0"/>
+                <!-- Ocean -->
+                <rect x="0" y="130" width="400" height="90" fill="#C5D8D4" opacity="0.4"/>
+                <path d="M 0 150 Q 40 145, 80 150 Q 120 155, 160 150 Q 200 145, 240 150 Q 280 155, 320 150 Q 360 145, 400 150" stroke="#A8C4C0" stroke-width="2" fill="none" opacity="0.5"/>
+                <path d="M 0 170 Q 50 165, 100 170 Q 150 175, 200 170 Q 250 165, 300 170 Q 350 175, 400 170" stroke="#A8C4C0" stroke-width="2" fill="none" opacity="0.4"/>
+                <!-- Coastline road -->
+                <path d="M -10 160 Q 80 140, 160 150 Q 240 160, 320 130 Q 370 110, 410 100" stroke="#B0B8A8" stroke-width="7" fill="none" stroke-linecap="round"/>
+                <!-- Palm trees -->
+                <line x1="60" y1="130" x2="60" y2="90" stroke="#C5B898" stroke-width="3" stroke-linecap="round"/>
+                <path d="M60 90 Q 45 80, 40 95 M60 90 Q 50 75, 60 70 M60 90 Q 75 75, 80 85" stroke="#A8B888" stroke-width="2" fill="none"/>
+                <line x1="320" y1="120" x2="320" y2="80" stroke="#C5B898" stroke-width="3" stroke-linecap="round"/>
+                <path d="M320 80 Q 305 70, 300 85 M320 80 Q 310 65, 320 60 M320 80 Q 335 65, 340 75" stroke="#A8B888" stroke-width="2" fill="none"/>
+                <!-- Sun -->
+                <circle cx="350" cy="40" r="16" fill="#D4C8A0" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="story-card__content">
+              <div class="story-card__route">
+                <span class="route-badge">Pune &rarr; Mahabaleshwar</span>
+              </div>
+              <h3 class="story-card__title">The Café That Wasn't on Any Map &mdash; But Roamerati Found It.</h3>
+              <div class="story-card__author">
+                <div class="story-card__author-avatar">
+                  <svg viewBox="0 0 32 32"><circle cx="16" cy="14" r="8" fill="#2D6A4F" opacity="0.5"/><path d="M8 30 Q 8 20, 16 20 Q 24 20, 24 30" fill="#2D6A4F" opacity="0.3"/></svg>
+                </div>
+                <div class="story-card__author-info">
+                  <div class="story-card__author-name">Priya Sharma</div>
+                  <div class="story-card__author-badge">Verified Traveler</div>
+                </div>
+              </div>
+              <div class="story-card__meta">
+                <span>4 min read</span>
+                <span>&middot;</span>
+                <span>1 week ago</span>
+              </div>
+              <div class="story-card__tags">
+                <span class="tag tag--grey">#café</span>
+                <span class="tag tag--grey">#hidden-gems</span>
+                <span class="tag tag--grey">#pune</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Story 3 -->
+          <article class="story-card">
+            <div class="story-card__header" role="img" aria-label="Forest waterfall illustration">
+              <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                <rect width="400" height="220" fill="#E6F0E8"/>
+                <!-- Dense forest -->
+                <rect x="30" y="60" width="6" height="140" fill="#C5E8D0"/><ellipse cx="33" cy="55" rx="40" ry="35" fill="#D8F3DC" opacity="0.6"/>
+                <rect x="100" y="80" width="5" height="120" fill="#C5E8D0"/><ellipse cx="102" cy="75" rx="35" ry="30" fill="#D8F3DC" opacity="0.5"/>
+                <rect x="280" y="70" width="6" height="130" fill="#C5E8D0"/><ellipse cx="283" cy="65" rx="42" ry="36" fill="#D8F3DC" opacity="0.6"/>
+                <rect x="350" y="90" width="5" height="110" fill="#C5E8D0"/><ellipse cx="352" cy="85" rx="30" ry="28" fill="#D8F3DC" opacity="0.5"/>
+                <!-- Waterfall -->
+                <rect x="185" y="50" width="30" height="100" rx="4" fill="#D4E8D5"/>
+                <line x1="195" y1="55" x2="195" y2="140" stroke="#52B788" stroke-width="3" stroke-linecap="round"/>
+                <line x1="205" y1="55" x2="205" y2="135" stroke="#7BC8A0" stroke-width="2" stroke-linecap="round"/>
+                <!-- Mist -->
+                <ellipse cx="200" cy="148" rx="28" ry="7" fill="#E0F2E9" opacity="0.5"/>
+                <!-- Pool -->
+                <ellipse cx="200" cy="158" rx="45" ry="6" fill="#52B788" opacity="0.2"/>
+                <!-- Ground -->
+                <rect x="0" y="165" width="400" height="55" fill="#D8E8D0" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="story-card__content">
+              <div class="story-card__route">
+                <span class="route-badge">Mangalore &rarr; Coorg</span>
+              </div>
+              <h3 class="story-card__title">Seven Waterfalls in One Drive. This Is How We Found Them.</h3>
+              <div class="story-card__author">
+                <div class="story-card__author-avatar">
+                  <svg viewBox="0 0 32 32"><circle cx="16" cy="14" r="8" fill="#2D6A4F" opacity="0.5"/><path d="M8 30 Q 8 20, 16 20 Q 24 20, 24 30" fill="#2D6A4F" opacity="0.3"/></svg>
+                </div>
+                <div class="story-card__author-info">
+                  <div class="story-card__author-name">Dhruv & Ananya</div>
+                  <div class="story-card__author-badge">Verified Travelers</div>
+                </div>
+              </div>
+              <div class="story-card__meta">
+                <span>8 min read</span>
+                <span>&middot;</span>
+                <span>2 weeks ago</span>
+              </div>
+              <div class="story-card__tags">
+                <span class="tag tag--grey">#roadtrip</span>
+                <span class="tag tag--grey">#waterfalls</span>
+                <span class="tag tag--grey">#coorg</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== APP DOWNLOAD CTA ===== -->
+    <section class="section app-cta" aria-label="Download the app">
+      <div class="container app-cta__grid">
+        <div class="app-cta__content reveal">
+          <h2>Take Roamerati on every drive.</h2>
+          <p>Your pocket companion for discovering the extraordinary in the ordinary.</p>
+          <ul class="app-cta__benefits">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Offline route access &mdash; no signal needed in the hills</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Real-time gem alerts as you drive</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>One-tap local guide booking</span>
+            </li>
+          </ul>
+          <div class="app-cta__buttons">
+            <a href="#" class="btn btn--ghost" style="gap:8px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 22 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.1 22C7.79 22.05 6.8 20.68 5.96 19.47C4.25 16.95 2.94 12.52 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.09 16.67C20.06 16.74 19.67 18.11 18.71 19.5ZM13 3.5C13.73 2.67 14.94 2.04 15.94 2C16.07 3.17 15.6 4.35 14.9 5.19C14.21 6.04 13.07 6.7 11.95 6.61C11.8 5.46 12.36 4.26 13 3.5Z"/></svg>
+              App Store
+            </a>
+            <a href="#" class="btn btn--ghost" style="gap:8px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3 20.5V3.5C3 2.91 3.34 2.39 3.84 2.15L13.69 12L3.84 21.85C3.34 21.6 3 21.09 3 20.5ZM16.81 15.12L6.05 21.34L14.54 12.85L16.81 15.12ZM20.16 10.81C20.5 11.08 20.75 11.5 20.75 12C20.75 12.5 20.53 12.9 20.18 13.18L17.89 14.5L15.39 12L17.89 9.5L20.16 10.81ZM6.05 2.66L16.81 8.88L14.54 11.15L6.05 2.66Z"/></svg>
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- Phone Mockup SVG -->
+        <div class="app-cta__phone reveal slide-in-right">
+          <svg viewBox="0 0 280 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Roamerati app phone mockup">
+            <!-- Phone frame -->
+            <rect x="10" y="10" width="260" height="520" rx="32" fill="#FFFFFF" stroke="#2C2C2C" stroke-width="2"/>
+            <!-- Screen -->
+            <rect x="18" y="18" width="244" height="504" rx="26" fill="#FFFFFF"/>
+            <!-- Status bar -->
+            <rect x="18" y="18" width="244" height="28" rx="26" fill="#F7F7F5"/>
+            <rect x="18" y="38" width="244" height="8" fill="#F7F7F5"/>
+            <circle cx="140" cy="32" r="10" fill="#2C2C2C" opacity="0.1"/>
+            <!-- App header -->
+            <rect x="30" y="55" width="120" height="12" rx="6" fill="#2D6A4F" opacity="0.8"/>
+            <rect x="30" y="75" width="80" height="8" rx="4" fill="#E8E8E8"/>
+            <!-- Route line on map -->
+            <rect x="18" y="95" width="244" height="200" fill="#F7F7F5"/>
+            <path d="M 40 270 C 70 250, 100 220, 140 200 C 180 180, 200 160, 240 120" stroke="#D8F3DC" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <path d="M 40 270 C 70 250, 100 220, 140 200 C 180 180, 200 160, 240 120" stroke="#2D6A4F" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <!-- Pins on map -->
+            <circle cx="100" cy="235" r="10" fill="#2D6A4F" stroke="#fff" stroke-width="2"/>
+            <text x="100" y="239" text-anchor="middle" font-size="7" fill="#fff" font-weight="700">1</text>
+            <circle cx="170" cy="185" r="10" fill="#2D6A4F" stroke="#fff" stroke-width="2"/>
+            <text x="170" y="189" text-anchor="middle" font-size="7" fill="#fff" font-weight="700">2</text>
+            <circle cx="220" cy="145" r="10" fill="#2D6A4F" stroke="#fff" stroke-width="2"/>
+            <text x="220" y="149" text-anchor="middle" font-size="7" fill="#fff" font-weight="700">3</text>
+            <!-- Bottom sheet -->
+            <rect x="18" y="330" width="244" height="192" rx="16" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1"/>
+            <rect x="130" y="338" width="20" height="4" rx="2" fill="#E8E8E8"/>
+            <!-- Sheet content -->
+            <rect x="32" y="355" width="100" height="10" rx="5" fill="#2D6A4F" opacity="0.8"/>
+            <rect x="32" y="375" width="160" height="8" rx="4" fill="#E8E8E8"/>
+            <rect x="32" y="390" width="140" height="8" rx="4" fill="#E8E8E8"/>
+            <!-- Tags -->
+            <rect x="32" y="412" width="50" height="18" rx="9" fill="#D8F3DC"/>
+            <rect x="90" y="412" width="55" height="18" rx="9" fill="#D8F3DC"/>
+            <!-- CTA -->
+            <rect x="32" y="445" width="216" height="36" rx="8" fill="#2D6A4F"/>
+            <!-- Side buttons -->
+            <rect x="8" y="100" width="3" height="28" rx="1.5" fill="#2C2C2C" opacity="0.15"/>
+            <rect x="8" y="140" width="3" height="22" rx="1.5" fill="#2C2C2C" opacity="0.15"/>
+            <rect x="269" y="110" width="3" height="36" rx="1.5" fill="#2C2C2C" opacity="0.15"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FINAL CTA BANNER ===== -->
+    <section class="section cta-banner topo-pattern" aria-label="Call to action">
+      <div class="container cta-banner__content">
+        <h2>Your next trip has 7 stories waiting.</h2>
+        <p>Stop driving past the extraordinary.</p>
+        <a href="route-discovery.html" class="btn btn--white btn--lg">Discover Your Route &rarr;</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <!-- Newsletter -->
+      <div class="footer__newsletter">
+        <h3>Get hidden gem alerts.</h3>
+        <p>Weekly discoveries delivered to your inbox. No spam, just wonder.</p>
+        <form class="footer__newsletter-form" onsubmit="event.preventDefault();alert('Thanks for subscribing!');">
+          <input type="email" placeholder="your@email.com" aria-label="Email address" required />
+          <button type="submit" class="btn btn--primary btn--sm">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer__grid">
+        <!-- Brand -->
+        <div class="footer__brand">
+          <a href="index.html" class="navbar__logo">
+            Roamerati<span class="navbar__logo-dot"></span>
+          </a>
+          <p>Every Route. A New Story.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Product -->
+        <div class="footer__col">
+          <h4>Product</h4>
+          <a href="explore.html">Explore</a>
+          <a href="route-discovery.html">Route Discovery</a>
+          <a href="guides.html">Local Guides</a>
+          <a href="#community">Community</a>
+          <a href="#">Mobile App</a>
+        </div>
+
+        <!-- Company -->
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="about.html">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+          <a href="#">Partners</a>
+        </div>
+
+        <!-- Legal -->
+        <div class="footer__col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2024 Roamerati. Built for the curious traveler.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/route-map.js" defer></script>
+  <script src="js/pages/home.js" defer></script>
+</body>
+</html>
